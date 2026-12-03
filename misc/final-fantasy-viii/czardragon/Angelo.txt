@@ -1,0 +1,289 @@
+Column 2: Angelo Value
+Column 3: Item Value
+Column 4: Random Index
+Column 5: Checks Until Next
+Column 6: Time Until Next
+
+ 1 | 06 | F0 | 01 |  4 | 00:53
+ 2 | 01 | C1 | 07 | 32 | 07:07
+ 3 | 02 | 17 | 29 | 86 | 19:07
+ 4 | 08 | 56 | 81 | 32 | 07:07
+ 5 | 00 | 3B | A3 | 19 | 04:13
+ 6 | 04 | E0 | B8 | 41 | 09:07
+ 7 | 03 | 98 | E3 |  1 | 00:13
+ 8 | 07 | F4 | E6 | 18 | 04:00
+ 9 | 05 | FF | FA |  5 | 01:07
+
+Column 2: 16 in 32 Odds
+Column 3:  4 in 32 Odds
+Column 4:  2 in 32 Odds
+Column 5:  2 in 32 Odds
+Column 6:  1 in 32 Odds
+Column 7:  7 in 32 Odds
+
+ 1 | Potion       | North Wind      | Hero          | Energy Crystal | Aegis Amulet   | Cottage
+ 2 | Potion+      | Occult Fan II   | Hero-Trial    | Jet Engine     | Pet House      | G-Hi-Potion
+ 3 | Mega Phoenix | Sleep Powder    | Elixir        | Jet Engine     | GF Scroll      | Cottage
+ 4 | Phoenix Down | Combat King 004 | Holy Stone    | Force Armlet   | Magic Scroll   | Cottage
+ 5 | Hi-Potion+   | Cactus Thorn    | Shell Stone   | Moon Curtain   | Healing Ring   | G-Potion
+ 6 | Potion       | Curse Spike     | Holy Stone    | Circlet        | Tent           | Tent
+ 7 | Potion       | Dragon Fin      | Protect Stone | Adamantine     | Draw Scroll    | G-Mega-Potion
+ 8 | X-Potion     | Steel Orb       | Protect Stone | Gold Armor     | Status Guard   | G-Returner
+ 9 | Mega Phoenix | Cactus Thorn    | Antidote      | Rune Armlet    | Hungry Cookpot | G-Potion
+
+Created by CzarDragon
+
+========================================
+
+Odds in 65536 of obtaining an item from a true RNG.
+
+ 4096 | Potion
+ 4096 | Potion+
+ 4096 | Hi-Potion
+ 4096 | Hi-Potion+
+ 4096 | X-Potion
+ 4096 | Mega-Potion
+ 4096 | Phoenix Down
+ 4096 | Mega Phoenix
+  192 | Elixir
+  192 | Megalixir
+  192 | Antidote
+  176 | Soft
+  176 | Eye Drops
+  176 | Echo Screen
+  176 | Holy Water
+  176 | Remedy
+  176 | Remedy+
+  176 | Hero-Trial
+  176 | Hero
+  176 | Holy War-Trial
+  176 | Holy War
+  176 | Shell Stone
+  176 | Protect Stone
+  176 | Aura Stone
+  176 | Death Stone
+  176 | Holy Stone
+  176 | Flare Stone
+  176 | Meteor Stone
+  176 | Ultima Stone
+  176 | Gysahl Greens
+  176 | Phoenix Pinion
+   -- | Friendship
+ 2136 | Tent
+ 2136 | Pet House
+ 2136 | Cottage
+ 2136 | G-Potion
+ 2080 | G-Hi-Potion
+ 2080 | G-Mega-Potion
+ 2080 | G-Returner
+   64 | Rename Card
+   64 | Amnesia Greens
+   64 | HP-J Scroll
+   64 | Str-J Scroll
+   64 | Vit-J Scroll
+   64 | Mag-J Scroll
+   64 | Spr-J Scroll
+   64 | Spd-J Scroll
+   64 | Luck-J Scroll
+   64 | Aegis Amulet
+   64 | Elem Atk
+   64 | Elem Guard
+   64 | Status Atk
+   64 | Status Guard
+   64 | Rosetta Stone
+   64 | Magic Scroll
+   64 | GF Scroll
+   64 | Draw Scroll
+   64 | Item Scroll
+   64 | Gambler Spirit
+   64 | Healing Ring
+   64 | Phoenix Spirit
+   64 | Med Kit
+   64 | Bomb Spirit
+   64 | Hungry Cookpot
+   -- | Mog's Amulet
+  128 | Steel Pipe
+  128 | Star Fragment
+  128 | Energy Crystal
+  128 | Samantha Soul
+  128 | Healing Mail
+  128 | Silver Mail
+  128 | Gold Armor
+  128 | Diamod Armor
+  128 | Regen Ring
+  128 | Giant's Ring
+  128 | Gaea's Ring
+  128 | Strength Love
+  128 | Power Wrist
+  128 | Hyper Wrist
+  128 | Turtle Shell
+  128 | Orihalcon
+  128 | Adamantine
+  128 | Rune Armlet
+  112 | Force Armlet
+  112 | Magic Armlet
+  112 | Circlet
+  112 | Hypno Crown
+  112 | Royal Crown
+  112 | Jet Engine
+  112 | Rocket Engine
+  112 | Moon Curtain
+  112 | Steel Curtain
+  112 | Glow Curtain
+  112 | Accelerator
+  112 | Monk's Code
+  112 | Knight's Code
+  112 | Doc's Code
+  112 | Hundred Needles
+  112 | Three Stars
+   -- | Ribbon
+   96 | Normal Ammo
+   96 | Shotgun Ammo
+   96 | Dark Ammo
+   96 | Fire Ammo
+   96 | Demolition Ammo
+   96 | Fast Ammo
+   96 | AP Ammo
+   96 | Pulse Ammo
+   96 | M-Stone Piece
+   96 | Magic Stone
+   96 | Wizard Stone
+   96 | Ochu Tentacle
+   96 | Healing Water
+   96 | Cockatrice Pinion
+   96 | Zombie Powder
+   96 | Lightweight
+   96 | Sharp Spike
+   96 | Screw
+   96 | Saw Blade
+   96 | Mesmerize Blade
+   96 | Vampire Fang
+   96 | Fury Fragment
+   96 | Betrayal Sword
+   96 | Sleep Powder
+   96 | Life Ring
+   96 | Dragon Fang
+   96 | Spider Web
+   96 | Coral Fragment
+   96 | Curse Spike
+   96 | Black Hole
+   96 | Water Crystal
+   96 | Missile
+   96 | Mystery Fluid
+   96 | Running Fire
+   96 | Inferno Fang
+   96 | Malboro Tentacle
+   96 | Whisper
+   96 | Laser Cannon
+   96 | Barrier
+   96 | Power Generator
+   96 | Dark Matter
+   96 | Bomb Fragment
+   96 | Red Fang
+   96 | Arctic Wind
+   96 | North Wind
+   96 | Shear Feather
+   96 | Dynamo Stone
+   96 | Venom Fang
+   96 | Steel Orb
+   96 | Moon Stone
+   96 | Dino Bone
+   96 | Windmill
+   96 | Dragon Skin
+   96 | Fish Fin
+   96 | Dragon Fin
+   96 | Silence Powder
+   96 | Poison Powder
+   96 | Dead Spirit
+   96 | Chef's Knife
+   96 | Cactus Thorn
+   64 | Shaman Stone
+   64 | Fuel
+   64 | Girl Next Door
+   64 | Sorceress' Letter
+   64 | Chocobo's Tag
+   64 | Pet Nametag
+   64 | Solomon Ring
+   64 | Magical Lamp
+   64 | Hp Up
+   64 | Str Up
+   64 | Vit Up
+   64 | Mag Up
+   64 | Spr Up
+   64 | Spd Up
+   64 | Luck Up
+   64 | LuvLuv G
+   64 | Weapons Mon 1st
+   64 | Weapons Mon Mar
+   64 | Weapons Mon Apr
+   64 | Weapons Mon May
+   64 | Weapons Mon Jun
+   64 | Weapons Mon Jul
+   64 | Weapons Mon Aug
+   64 | Combat King 001
+   64 | Combat King 002
+   64 | Combat King 003
+   64 | Combat King 004
+   64 | Combat King 005
+   64 | Pet Pals Vol.1
+   64 | Pet Pals Vol.2
+   64 | Pet Pals Vol.3
+   64 | Pet Pals Vol.4
+   64 | Pet Pals Vol.5
+   64 | Pet Pals Vol.6
+   64 | Occult Fan I
+   64 | Occult Fan II
+   64 | Occult Fan III
+   64 | Occult Fan IV
+
+Created by CzarDragon
+
+========================================
+
+Odds in 288 of obtaining an item from FF8's RNG
+
+   48 | Potion
+   16 | Potion+
+   16 | Hi-Potion+
+   16 | X-Potion
+   16 | Phoenix Down
+   32 | Mega Phoenix
+    2 | Elixir
+    2 | Antidote
+    2 | Hero-Trial
+    2 | Hero
+    2 | Shell Stone
+    4 | Protect Stone
+    4 | Holy Stone
+    8 | Tent
+    1 | Pet House
+   21 | Cottage
+   14 | G-Potion
+    7 | G-Hi-Potion
+    7 | G-Mega-Potion
+    7 | G-Returner
+    1 | Aegis Amulet
+    1 | Status Guard
+    1 | Magic Scroll
+    1 | GF Scroll
+    1 | Draw Scroll
+    1 | Healing Ring
+    1 | Hungry Cookpot
+    2 | Energy Crystal
+    2 | Gold Armor
+    2 | Adamantine
+    2 | Rune Armlet
+    2 | Force Armlet
+    2 | Circlet
+    4 | Jet Engine
+    2 | Moon Curtain
+    4 | Sleep Powder
+    4 | Curse Spike
+    4 | North Wind
+    4 | Steel Orb
+    4 | Dragon Fin
+    8 | Cactus Thorn
+    4 | Combat King 004
+    4 | Occult Fan II
+
+Created by CzarDragon

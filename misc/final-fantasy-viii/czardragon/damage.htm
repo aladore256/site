@@ -1,0 +1,84 @@
+<HTML>
+  <HEAD>
+    <TITLE>Final Fantasy VIII Damage Calculator</TITLE>
+  </HEAD>
+
+  <BODY>
+    <FORM Name=fDamage>
+      <TABLE>
+        <TR><TD WIDTH=300>
+          Strength = <INPUT Name=tStrength Value=50><BR>
+          Vitality = <INPUT Name=tVitality Value=25><BR>
+          Weapon =   <INPUT Name=tWeapon   Value=20>
+          <BR><BR>
+          <INPUT Type=Button Value=Physical onClick=physical()>
+        </TD>
+
+        <TD WIDTH=300>
+          Magic =  <INPUT Name=tMagic  Value=25><BR>
+          Spirit = <INPUT Name=tSpirit Value=10><BR>
+          Spell =  <INPUT Name=tSpell  Value=18>
+          <BR><BR>
+          <INPUT Type=Button Value=Magical onClick=magical()>
+        </TD></TR>
+      </TABLE>
+      <BR><BR>
+      Damage = <INPUT Name=tDamage>
+    </FORM>
+    <H2>Created By CzarDragon</H2>
+    <TABLE BORDER>
+      <TR><TH COLSPAN=2>Spell Values</TH></TR>
+      <TR><TH>  0</TH><TD>Life, Full-life, Regen, Esuna, Dispel, Protect, Shell, Reflect, Aura,<BR>
+                          Double, Triple, Haste, Slow, Stop, Blind, Confuse, Sleep, Silence,<BR>
+                          Break, Death, Pain, Berserk, Float, Zombie, Scan, Wall, Rapture, The End</TD></TR>
+      <TR><TH>  4</TH><TD>Demi</TD></TR>
+      <TR><TH> 15</TH><TD>Percent</TD></TR>
+      <TR><TH> 16</TH><TD>Full-cure</TD></TR>
+      <TR><TH> 18</TH><TD>Fire, Blizzard, Thunder, Cure</TD></TR>
+      <TR><TH> 20</TH><TD>Meteor</TD></TR>
+      <TR><TH> 22</TH><TD>Aero</TD></TR>
+      <TR><TH> 24</TH><TD>Fira, Blizzara, Thundara</TD></TR>
+      <TR><TH> 26</TH><TD>Water, Drain</TD></TR>
+      <TR><TH> 30</TH><TD>Bio</TD></TR>
+      <TR><TH> 32</TH><TD>Meltdown</TD></TR>
+      <TR><TH> 35</TH><TD>Firaga, Blizzaga, Thundaga</TD></TR>
+      <TR><TH> 36</TH><TD>Cura</TD></TR>
+      <TR><TH> 38</TH><TD>Tornado</TD></TR>
+      <TR><TH> 40</TH><TD>Quake</TD></TR>
+      <TR><TH> 48</TH><TD>Holy, Flare</TD></TR>
+      <TR><TH> 60</TH><TD>Curaga</TD></TR>
+      <TR><TH> 80</TH><TD>Ultima</TD></TR>
+      <TR><TH>120</TH><TD>Apocalypse</TD></TR>
+      <TR><TH>160</TH><TD>Catastrophe</TD></TR>
+    </TABLE>
+  </BODY>
+
+  <SCRIPT>
+    function physical()
+    {
+      vDamage = new Number()
+      vDamage = 0xFFFFFFFF & document.fDamage.tStrength.value
+      vDamage = 0xFFFFFFFF & (vDamage * vDamage)
+      vDamage = 0xFFFFFFFF & (vDamage >>> 4)
+      vDamage = 0xFFFFFFFF & (vDamage + (0xFFFFFFFF & document.fDamage.tStrength.value))
+      vDamage = 0xFFFFFFFF & (vDamage * (0xFFFFFFFF & (265 - (0xFFFFFFFF & document.fDamage.tVitality.value))))
+      vDamage = 0xFFFFFFFF & (vDamage >>> 8)
+      vDamage = 0xFFFFFFFF & (vDamage * (0xFFFFFFFF & document.fDamage.tWeapon.value))
+      vDamage = 0xFFFFFFFF & (vDamage >>> 5)
+      vDamage = 0xFFFFFFFF & (vDamage * 2)
+      document.fDamage.tDamage.value = vDamage
+    }
+
+    function magical()
+    {
+      vDamage = new Number()
+      vDamage = 0xFFFFFFFF & document.fDamage.tMagic.value
+      vDamage = 0xFFFFFFFF & (vDamage + (0xFFFFFFFF & document.fDamage.tSpell.value))
+      vDamage = 0xFFFFFFFF & (vDamage * (0xFFFFFFFF & (265 - (0xFFFFFFFF & document.fDamage.tSpirit.value))))
+      vDamage = 0xFFFFFFFF & (vDamage >>> 2)
+      vDamage = 0xFFFFFFFF & (vDamage * (0xFFFFFFFF & document.fDamage.tSpell.value))
+      vDamage = 0xFFFFFFFF & (vDamage >>> 8)
+      document.fDamage.tDamage.value = vDamage
+    }
+  </SCRIPT>
+</HTML>

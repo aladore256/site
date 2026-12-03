@@ -1,0 +1,3600 @@
++----------------------+
+| Dummy                |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 255      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 G-Potion          |  1 G-Potion          |
+|  1 G-Returner        |  1 G-Returner        |
+|  1 G-Potion          |  1 G-Potion          |
+|  1 Tent              |  1 Tent              |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 G-Potion          |  1 G-Potion          |
+|  1 G-Returner        |  1 G-Returner        |
+|  1 G-Potion          |  1 G-Potion          |
+|  1 Tent              |  1 Tent              |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 G-Potion          |  1 G-Potion          |
+|  1 G-Returner        |  1 G-Returner        |
+|  1 G-Potion          |  1 G-Potion          |
+|  1 Tent              |  1 Tent              |
++----------------------+----------------------+
+
++----------------------+
+| GIM52A               |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Missile           |  4 Screw             |
+|  1 Missile           |  1 Missile           |
+|  1 Missile           |  1 Windmill          |
+|  1 Missile           |  2 Fuel              |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Missile           |  8 Screw             |
+|  1 Missile           |  1 Missile           |
+|  1 Missile           |  1 Windmill          |
+|  1 Missile           |  6 Fuel              |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  2 Missile           |  2 Missile           |
+|  2 Missile           |  3 Fuel              |
+|  2 Missile           |  2 Windmill          |
+|  2 Missile           |  6 Fuel              |
++----------------------+----------------------+
+
++----------------------+
+| Blobra               |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  2 M-Stone Piece     |  2 M-Stone Piece     |
+|  4 M-Stone Piece     |  4 M-Stone Piece     |
+|  1 Rune Armlet       |  6 M-Stone Piece     |
+|  1 Rune Armlet       |  1 Rune Armlet       |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  4 Magic Stone       |  2 Magic Stone       |
+|  4 Magic Stone       |  4 Magic Stone       |
+|  1 Rune Armlet       |  1 Rune Armlet       |
+|  1 Rune Armlet       |  1 Rune Armlet       |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  8 Wizard Stone      |  3 Wizard Stone      |
+|  8 Wizard Stone      |  5 Wizard Stone      |
+|  1 Rune Armlet       |  1 Rune Armlet       |
+|  1 Rune Armlet       |  1 Rune Armlet       |
++----------------------+----------------------+
+
++----------------------+
+| Thrustaevis          |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Dynamo Stone      |  1 Dynamo Stone      |
+|  2 Dynamo Stone      |  1 Dynamo Stone      |
+|  1 Windmill          |  2 M-Stone Piece     |
+|  1 Windmill          |  1 Windmill          |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  2 Dynamo Stone      |  2 Dynamo Stone      |
+|  3 Dynamo Stone      |  2 Dynamo Stone      |
+|  2 Windmill          |  2 Windmill          |
+|  3 Windmill          |  2 Windmill          |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  2 Windmill          |  4 Dynamo Stone      |
+|  2 Windmill          |  2 Windmill          |
+|  3 Windmill          |  3 Windmill          |
+|  4 Windmill          |  4 Windmill          |
++----------------------+----------------------+
+
++----------------------+
+| Geezard              |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 128      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  8 Screw             |  2 Screw             |
+|  8 Screw             |  4 Screw             |
+|  8 Screw             |  1 Healing Water     |
+|  8 Screw             |  1 Healing Water     |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+| 12 Screw             |  4 Screw             |
+| 12 Screw             |  1 Magic Stone       |
+| 12 Screw             |  2 Healing Water     |
+| 12 Screw             |  2 Healing Water     |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+| 16 Screw             |  6 Screw             |
+| 16 Screw             |  1 Wizard Stone      |
+| 16 Screw             |  2 Healing Water     |
+| 16 Screw             |  2 Healing Water     |
++----------------------+----------------------+
+
++----------------------+
+| Belhelmel            |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 152      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Saw Blade         |  1 M-Stone Piece     |
+|  1 Saw Blade         |  1 Saw Blade         |
+|  1 Saw Blade         |  1 Saw Blade         |
+|  1 Saw Blade         |  1 M-Stone Piece     |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  2 Saw Blade         |  1 Magic Stone       |
+|  2 Saw Blade         |  2 Saw Blade         |
+|  2 Saw Blade         |  1 Saw Blade         |
+|  2 Saw Blade         |  2 Magic Stone       |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  6 Saw Blade         |  3 Wizard Stone      |
+|  6 Saw Blade         |  4 Saw Blade         |
+|  6 Saw Blade         |  6 Saw Blade         |
+|  6 Saw Blade         |  1 Laser Cannon      |
++----------------------+----------------------+
+
++----------------------+
+| Glacial Eye          |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Vampire Fang      |  1 M-Stone Piece     |
+|  1 Arctic Wind       |  2 M-Stone Piece     |
+|  1 Arctic Wind       |  1 Vampire Fang      |
+|  1 Arctic Wind       |  1 Arctic Wind       |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Vampire Fang      |  1 Vampire Fang      |
+|  1 North Wind        |  1 North Wind        |
+|  1 North Wind        |  2 Arctic Wind       |
+|  1 North Wind        |  3 Arctic Wind       |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  2 Vampire Fang      |  2 Vampire Fang      |
+|  2 North Wind        |  1 North Wind        |
+|  2 North Wind        |  2 North Wind        |
+|  3 North Wind        |  2 North Wind        |
++----------------------+----------------------+
+
++----------------------+
+| SAM08G               |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Running Fire      |  2 M-Stone Piece     |
+|  1 Running Fire      |  1 Running Fire      |
+|  1 Running Fire      |  1 Dragon Fin        |
+|  1 Running Fire      |  1 Dragon Fang       |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Running Fire      |  1 Dragon Fin        |
+|  1 Running Fire      |  1 Running Fire      |
+|  2 Running Fire      |  1 Dragon Fang       |
+|  2 Running Fire      |  1 Dragon Fang       |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  3 Running Fire      |  2 Dragon Fin        |
+|  3 Running Fire      |  2 Running Fire      |
+|  4 Running Fire      |  2 Dragon Fang       |
+|  4 Running Fire      |  2 Dragon Fang       |
++----------------------+----------------------+
+
++----------------------+
+| GIM47N               |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  2 Steel Orb         |  1 Steel Orb         |
+|  2 Steel Orb         |  4 Screw             |
+|  2 Steel Orb         |  1 Steel Pipe        |
+|  2 Steel Orb         |  1 Steel Pipe        |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  3 Steel Orb         |  2 Steel Orb         |
+|  3 Steel Orb         |  6 Screw             |
+|  3 Steel Orb         |  1 Steel Pipe        |
+|  3 Steel Orb         |  2 Shear Feather     |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  6 Steel Orb         |  4 Steel Orb         |
+|  6 Steel Orb         |  8 Screw             |
+|  6 Steel Orb         |  3 Shear Feather     |
+|  6 Steel Orb         |  3 Shear Feather     |
++----------------------+----------------------+
+
++----------------------+
+| Mesmerize            |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Mesmerize Blade   |  1 Life Ring         |
+|  1 Mesmerize Blade   |  1 Mesmerize Blade   |
+|  1 Mesmerize Blade   |  2 Healing Water     |
+|  1 Mesmerize Blade   |  3 Healing Water     |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  2 Mesmerize Blade   |  1 Life Ring         |
+|  2 Mesmerize Blade   |  2 Mesmerize Blade   |
+|  2 Mesmerize Blade   |  2 Healing Mail      |
+|  2 Mesmerize Blade   |  3 Healing Mail      |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  6 Mesmerize Blade   |  4 Mesmerize Blade   |
+|  6 Mesmerize Blade   |  2 Life Ring         |
+|  6 Mesmerize Blade   |  2 Regen Ring        |
+|  6 Mesmerize Blade   |  6 Healing Mail      |
++----------------------+----------------------+
+
++----------------------+
+| Buel                 |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty:  64      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  2 M-Stone Piece     |  2 M-Stone Piece     |
+|  2 M-Stone Piece     |  1 M-Stone Piece     |
+|  3 M-Stone Piece     |  2 M-Stone Piece     |
+|  3 M-Stone Piece     |  3 M-Stone Piece     |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  2 Magic Stone       |  1 Magic Stone       |
+|  2 Magic Stone       |  1 Magic Stone       |
+|  3 Magic Stone       |  2 Magic Stone       |
+|  1 Circlet           |  3 Magic Stone       |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  2 Wizard Stone      |  1 Wizard Stone      |
+|  2 Wizard Stone      |  1 Wizard Stone      |
+|  1 Circlet           |  2 Wizard Stone      |
+|  1 Circlet           |  3 Wizard Stone      |
++----------------------+----------------------+
+
++----------------------+
+| Sphinxaur            |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty:   0      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Elixir            |  0                   |
+|  1 Elixir            |  0                   |
+|  1 Elixir            |  0                   |
+|  1 Elixir            |  0                   |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Elixir            |  0                   |
+|  1 Elixir            |  0                   |
+|  1 Elixir            |  0                   |
+|  1 Elixir            |  0                   |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Elixir            |  0                   |
+|  1 Elixir            |  0                   |
+|  1 Elixir            |  0                   |
+|  1 Elixir            |  0                   |
++----------------------+----------------------+
+
++----------------------+
+| Sphinxara            |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:   0      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  0                   |  1 Megalixir         |
+|  0                   |  1 Megalixir         |
+|  0                   |  2 Megalixir         |
+|  0                   |  2 Megalixir         |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  0                   |  1 Megalixir         |
+|  0                   |  1 Megalixir         |
+|  0                   |  2 Megalixir         |
+|  0                   |  2 Megalixir         |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  0                   |  1 Megalixir         |
+|  0                   |  1 Megalixir         |
+|  0                   |  2 Megalixir         |
+|  0                   |  2 Megalixir         |
++----------------------+----------------------+
+
++----------------------+
+| Snow Lion            |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Healing Mail      |  2 North Wind        |
+|  1 Healing Mail      |  2 North Wind        |
+|  2 Healing Mail      |  2 Healing Mail      |
+|  2 Healing Mail      |  2 Healing Mail      |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  3 Healing Mail      |  4 North Wind        |
+|  3 Healing Mail      |  4 North Wind        |
+|  4 Healing Mail      |  4 Healing Mail      |
+|  4 Healing Mail      |  1 Silver Mail       |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  8 Healing Mail      |  6 North Wind        |
+|  8 Healing Mail      |  6 North Wind        |
+|  8 Healing Mail      |  1 Silver Mail       |
+|  8 Healing Mail      |  2 Silver Mail       |
++----------------------+----------------------+
+
++----------------------+
+| Anacondaur           |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  2 Venom Fang        |  4 M-Stone Piece     |
+|  2 Venom Fang        |  1 Venom Fang        |
+|  2 Venom Fang        |  2 Venom Fang        |
+|  2 Venom Fang        |  2 Dragon Skin       |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  4 Venom Fang        |  2 Venom Fang        |
+|  4 Venom Fang        |  3 Venom Fang        |
+|  4 Venom Fang        |  4 Venom Fang        |
+|  4 Venom Fang        |  2 Dragon Skin       |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  8 Venom Fang        |  4 Dragon Skin       |
+|  8 Venom Fang        |  6 Dragon Skin       |
+|  8 Venom Fang        |  8 Dragon Skin       |
+|  8 Venom Fang        |  1 Star Fragment     |
++----------------------+----------------------+
+
++----------------------+
+| Grat                 |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 180      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  2 Silence Powder    |  1 Sleep Powder      |
+|  2 Silence Powder    |  1 Silence Powder    |
+|  2 Silence Powder    |  1 Poison Powder     |
+|  2 Silence Powder    |  1 Poison Powder     |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  4 Silence Powder    |  2 Sleep Powder      |
+|  4 Silence Powder    |  2 Silence Powder    |
+|  4 Silence Powder    |  3 Poison Powder     |
+|  4 Silence Powder    |  2 Poison Powder     |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  8 Silence Powder    |  6 Sleep Powder      |
+|  8 Silence Powder    |  6 Silence Powder    |
+|  8 Silence Powder    |  8 Poison Powder     |
+|  8 Silence Powder    |  8 Poison Powder     |
++----------------------+----------------------+
+
++----------------------+
+| Cockatrice           |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Cockatrice Pinion |  1 Coral Fragment    |
+|  1 Cockatrice Pinion |  1 Cockatrice Pinion |
+|  1 Cockatrice Pinion |  1 Cockatrice Pinion |
+|  1 Cockatrice Pinion |  1 Cockatrice Pinion |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  2 Cockatrice Pinion |  1 Cockatrice Pinion |
+|  2 Cockatrice Pinion |  1 Coral Fragment    |
+|  2 Cockatrice Pinion |  1 Shear Feather     |
+|  2 Cockatrice Pinion |  1 Shear Feather     |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  4 Cockatrice Pinion |  2 Cockatrice Pinion |
+|  4 Cockatrice Pinion |  2 Shear Feather     |
+|  4 Cockatrice Pinion |  3 Cockatrice Pinion |
+|  4 Cockatrice Pinion |  3 Shear Feather     |
++----------------------+----------------------+
+
++----------------------+
+| Caterchipillar       |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Spider Web        |  1 Spider Web        |
+|  1 Spider Web        |  1 M-Stone Piece     |
+|  1 Spider Web        |  1 M-Stone Piece     |
+|  1 Spider Web        |  2 M-Stone Piece     |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  2 Spider Web        |  2 Spider Web        |
+|  2 Spider Web        |  1 Magic Stone       |
+|  2 Spider Web        |  2 Magic Stone       |
+|  2 Spider Web        |  2 Magic Stone       |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  4 Spider Web        |  4 Spider Web        |
+|  4 Spider Web        |  4 Spider Web        |
+|  4 Spider Web        |  8 Wizard Stone      |
+|  4 Spider Web        |  8 Wizard Stone      |
++----------------------+----------------------+
+
++----------------------+
+| Red Bat              |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 192      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Vampire Fang      |  1 M-Stone Piece     |
+|  1 Vampire Fang      |  1 M-Stone Piece     |
+|  1 Vampire Fang      |  1 Vampire Fang      |
+|  1 Vampire Fang      |  1 Vampire Fang      |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Vampire Fang      |  1 Magic Stone       |
+|  2 Vampire Fang      |  1 Vampire Fang      |
+|  2 Vampire Fang      |  2 Magic Stone       |
+|  2 Vampire Fang      |  2 Vampire Fang      |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  2 Vampire Fang      |  1 Wizard Stone      |
+|  2 Vampire Fang      |  1 Vampire Fang      |
+|  2 Vampire Fang      |  2 Wizard Stone      |
+|  2 Vampire Fang      |  2 Vampire Fang      |
++----------------------+----------------------+
+
++----------------------+
+| Blitz                |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  2 Betrayal Sword    |  1 M-Stone Piece     |
+|  2 Betrayal Sword    |  1 Betrayal Sword    |
+|  2 Betrayal Sword    |  1 Coral Fragment    |
+|  2 Betrayal Sword    |  1 Coral Fragment    |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  4 Betrayal Sword    |  2 Magic Stone       |
+|  4 Betrayal Sword    |  3 Magic Stone       |
+|  4 Betrayal Sword    |  2 Betrayal Sword    |
+|  4 Betrayal Sword    |  1 Betrayal Sword    |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  8 Betrayal Sword    |  1 Shear Feather     |
+|  8 Betrayal Sword    |  2 Shear Feather     |
+|  8 Betrayal Sword    |  3 Shear Feather     |
+|  1 Power Generator   |  4 Shear Feather     |
++----------------------+----------------------+
+
++----------------------+
+| Fastitocalon         |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Water Crystal     |  3 Fish Fin          |
+|  1 Water Crystal     |  1 Water Crystal     |
+|  1 Water Crystal     |  2 Water Crystal     |
+|  1 Water Crystal     |  8 Fish Fin          |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  4 Water Crystal     |  6 Fish Fin          |
+|  4 Water Crystal     |  2 Water Crystal     |
+|  4 Water Crystal     |  4 Water Crystal     |
+|  4 Water Crystal     |  8 Fish Fin          |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  8 Water Crystal     |  8 Fish Fin          |
+|  8 Water Crystal     |  4 Water Crystal     |
+|  8 Water Crystal     |  4 Water Crystal     |
+|  8 Water Crystal     |  8 Water Crystal     |
++----------------------+----------------------+
+
++----------------------+
+| Fastitocalon         |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  2 Fish Fin          |  1 Fish Fin          |
+|  2 Fish Fin          |  1 Fish Fin          |
+|  2 Fish Fin          |  2 Fish Fin          |
+|  2 Fish Fin          |  3 Fish Fin          |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  4 Fish Fin          |  1 Fish Fin          |
+|  4 Fish Fin          |  2 Fish Fin          |
+|  4 Fish Fin          |  1 Water Crystal     |
+|  4 Fish Fin          |  1 Water Crystal     |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  8 Fish Fin          |  2 Fish Fin          |
+|  8 Fish Fin          |  3 Fish Fin          |
+|  8 Fish Fin          |  1 Water Crystal     |
+|  8 Fish Fin          |  2 Water Crystal     |
++----------------------+----------------------+
+
++----------------------+
+| Gesper               |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Black Hole        |  1 Black Hole        |
+|  1 Black Hole        |  4 M-Stone Piece     |
+|  1 Black Hole        |  1 Remedy            |
+|  1 Black Hole        |  1 Remedy            |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  2 Black Hole        |  2 Black Hole        |
+|  2 Black Hole        |  2 Black Hole        |
+|  2 Black Hole        |  2 Remedy            |
+|  2 Black Hole        |  2 Remedy            |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  2 Black Hole        |  1 Black Hole        |
+|  2 Black Hole        |  4 Wizard Stone      |
+|  2 Black Hole        |  2 Remedy            |
+|  2 Black Hole        |  4 Remedy            |
++----------------------+----------------------+
+
++----------------------+
+| Creeps               |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Coral Fragment    |  1 M-Stone Piece     |
+|  1 Coral Fragment    |  1 M-Stone Piece     |
+|  2 Coral Fragment    |  2 M-Stone Piece     |
+|  1 Coral Fragment    |  1 Coral Fragment    |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  4 Coral Fragment    |  1 Curse Spike       |
+|  4 Coral Fragment    |  1 Coral Fragment    |
+|  4 Coral Fragment    |  1 Shear Feather     |
+|  4 Coral Fragment    |  1 Shear Feather     |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  8 Coral Fragment    |  1 Shear Feather     |
+|  8 Coral Fragment    |  1 Curse Spike       |
+|  8 Coral Fragment    |  2 Shear Feather     |
+|  8 Coral Fragment    |  2 Curse Spike       |
++----------------------+----------------------+
+
++----------------------+
+| Hexadragon           |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  2 Red Fang          |  2 Dragon Fang       |
+|  2 Red Fang          |  2 Red Fang          |
+|  2 Red Fang          |  2 Dragon Skin       |
+|  2 Red Fang          |  2 Dragon Skin       |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  4 Red Fang          |  6 Dragon Fang       |
+|  4 Red Fang          |  3 Red Fang          |
+|  4 Red Fang          |  2 Inferno Fang      |
+|  4 Red Fang          |  2 Inferno Fang      |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  8 Red Fang          |  6 Red Fang          |
+|  8 Red Fang          |  4 Inferno Fang      |
+|  8 Red Fang          |  1 Star Fragment     |
+|  8 Red Fang          |  2 Star Fragment     |
++----------------------+----------------------+
+
++----------------------+
+| Blood Soul           |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Zombie Powder     |  1 M-Stone Piece     |
+|  1 Zombie Powder     |  1 Zombie Powder     |
+|  1 Zombie Powder     |  1 M-Stone Piece     |
+|  1 Zombie Powder     |  1 M-Stone Piece     |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  2 Zombie Powder     |  1 Zombie Powder     |
+|  2 Zombie Powder     |  1 Zombie Powder     |
+|  2 Zombie Powder     |  2 M-Stone Piece     |
+|  2 Zombie Powder     |  2 M-Stone Piece     |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  4 Zombie Powder     |  2 Zombie Powder     |
+|  4 Zombie Powder     |  2 Zombie Powder     |
+|  4 Zombie Powder     |  4 Magic Stone       |
+|  4 Zombie Powder     |  4 Magic Stone       |
++----------------------+----------------------+
+
++----------------------+
+| Elastoid             |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 128      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Shear Feather     |  4 M-Stone Piece     |
+|  2 Shear Feather     |  4 M-Stone Piece     |
+|  2 Shear Feather     |  8 M-Stone Piece     |
+|  2 Shear Feather     |  8 M-Stone Piece     |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  2 Shear Feather     |  4 Magic Stone       |
+|  2 Shear Feather     |  4 Magic Stone       |
+|  2 Shear Feather     |  8 Magic Stone       |
+|  4 Shear Feather     |  1 Laser Cannon      |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Laser Cannon      |  4 Wizard Stone      |
+|  1 Laser Cannon      |  4 Wizard Stone      |
+|  1 Laser Cannon      |  1 Laser Cannon      |
+|  1 Laser Cannon      |  1 Laser Cannon      |
++----------------------+----------------------+
+
++----------------------+
+| Armadodo             |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 128      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Turtle Shell      |  2 M-Stone Piece     |
+|  1 Turtle Shell      |  1 Sharp Spike       |
+|  1 Turtle Shell      |  1 Sharp Spike       |
+|  1 Turtle Shell      |  2 Sharp Spike       |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  2 Turtle Shell      |  3 Magic Stone       |
+|  2 Turtle Shell      |  2 Sharp Spike       |
+|  2 Turtle Shell      |  2 Sharp Spike       |
+|  2 Turtle Shell      |  2 Turtle Shell      |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  3 Turtle Shell      |  1 Turtle Shell      |
+|  3 Turtle Shell      |  2 Sharp Spike       |
+|  3 Turtle Shell      |  3 Sharp Spike       |
+|  3 Turtle Shell      |  2 Turtle Shell      |
++----------------------+----------------------+
+
++----------------------+
+| Bite Bug             |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 128      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  2 M-Stone Piece     |  1 M-Stone Piece     |
+|  2 M-Stone Piece     |  1 M-Stone Piece     |
+|  2 M-Stone Piece     |  2 M-Stone Piece     |
+|  2 M-Stone Piece     |  2 M-Stone Piece     |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  2 Magic Stone       |  4 M-Stone Piece     |
+|  2 Magic Stone       |  1 Magic Stone       |
+|  2 Magic Stone       |  2 Magic Stone       |
+|  2 Magic Stone       |  2 Magic Stone       |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  2 Wizard Stone      |  1 Wizard Stone      |
+|  2 Wizard Stone      |  1 Wizard Stone      |
+|  2 Wizard Stone      |  2 Wizard Stone      |
+|  2 Wizard Stone      |  2 Wizard Stone      |
++----------------------+----------------------+
+
++----------------------+
+| Jelleye              |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Healing Water     |  1 M-Stone Piece     |
+|  1 Healing Water     |  2 M-Stone Piece     |
+|  2 Healing Water     |  3 M-Stone Piece     |
+|  2 Healing Water     |  4 M-Stone Piece     |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  2 Healing Water     |  1 Magic Stone       |
+|  2 Healing Water     |  2 Magic Stone       |
+|  4 Healing Water     |  3 Magic Stone       |
+|  4 Healing Water     |  4 Magic Stone       |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  4 Healing Water     |  1 Wizard Stone      |
+|  4 Healing Water     |  2 Wizard Stone      |
+|  8 Healing Water     |  3 Wizard Stone      |
+|  8 Healing Water     |  4 Wizard Stone      |
++----------------------+----------------------+
+
++----------------------+
+| Tri-Point            |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:   0      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  0                   |  1 Rocket Engine     |
+|  0                   |  1 Rocket Engine     |
+|  0                   |  1 Rocket Engine     |
+|  0                   |  1 Rocket Engine     |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  0                   |  1 Rocket Engine     |
+|  0                   |  1 Rocket Engine     |
+|  0                   |  1 Rocket Engine     |
+|  0                   |  1 Rocket Engine     |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  0                   |  1 Rocket Engine     |
+|  0                   |  1 Rocket Engine     |
+|  0                   |  1 Rocket Engine     |
+|  0                   |  1 Rocket Engine     |
++----------------------+----------------------+
+
++----------------------+
+| Turtapod             |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  2 Wizard Stone      |  1 Wizard Stone      |
+|  2 Wizard Stone      |  1 Wizard Stone      |
+|  2 Wizard Stone      |  1 Life Ring         |
+|  2 Wizard Stone      |  1 Life Ring         |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  4 Wizard Stone      |  2 Life Ring         |
+|  4 Wizard Stone      |  1 Healing Mail      |
+|  4 Wizard Stone      |  1 Regen Ring        |
+|  4 Wizard Stone      |  2 Regen Ring        |
++----------------------+----------------------+
+| Level 40:            | Level 40:            |
+|  8 Wizard Stone      |  6 Life Ring         |
+|  8 Wizard Stone      |  3 Healing Mail      |
+|  8 Wizard Stone      |  2 Regen Ring        |
+|  8 Wizard Stone      |  3 Regen Ring        |
++----------------------+----------------------+
+
++----------------------+
+| Wendigo              |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Steel Pipe        |  1 Steel Orb         |
+|  1 Steel Pipe        |  1 Steel Pipe        |
+|  1 Steel Pipe        |  1 Steel Pipe        |
+|  1 Steel Pipe        |  1 Steel Orb         |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  2 Steel Pipe        |  2 Steel Orb         |
+|  2 Steel Pipe        |  2 Steel Pipe        |
+|  2 Steel Pipe        |  1 Strength Love     |
+|  2 Steel Pipe        |  3 Steel Orb         |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  4 Steel Pipe        |  6 Steel Orb         |
+|  4 Steel Pipe        |  1 Strength Love     |
+|  4 Steel Pipe        |  2 Black Hole        |
+|  4 Steel Pipe        |  3 Black Hole        |
++----------------------+----------------------+
+
++----------------------+
+| Gayla                |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Mystery Fluid     |  2 M-Stone Piece     |
+|  1 Mystery Fluid     |  2 M-Stone Piece     |
+|  1 Mystery Fluid     |  1 Mystery Fluid     |
+|  1 Mystery Fluid     |  1 Mystery Fluid     |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Mystery Fluid     |  2 Magic Stone       |
+|  1 Mystery Fluid     |  1 Mystery Fluid     |
+|  2 Mystery Fluid     |  2 Mystery Fluid     |
+|  2 Mystery Fluid     |  1 Magic Stone       |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  3 Mystery Fluid     |  3 Wizard Stone      |
+|  3 Mystery Fluid     |  2 Mystery Fluid     |
+|  4 Mystery Fluid     |  3 Mystery Fluid     |
+|  4 Mystery Fluid     |  4 Mystery Fluid     |
++----------------------+----------------------+
+
++----------------------+
+| Gerogero             |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  2 Phoenix Down      |  8 Zombie Powder     |
+|  2 Phoenix Down      |  8 Zombie Powder     |
+|  2 Phoenix Down      |  8 Zombie Powder     |
+|  2 Phoenix Down      |  8 Zombie Powder     |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  2 Phoenix Down      |  8 Zombie Powder     |
+|  2 Phoenix Down      |  8 Zombie Powder     |
+|  2 Phoenix Down      |  8 Zombie Powder     |
+|  2 Phoenix Down      |  8 Zombie Powder     |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  2 Phoenix Down      |  8 Zombie Powder     |
+|  2 Phoenix Down      |  8 Zombie Powder     |
+|  2 Phoenix Down      |  8 Zombie Powder     |
+|  2 Phoenix Down      |  8 Zombie Powder     |
++----------------------+----------------------+
+
++----------------------+
+| Death Claw           |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  2 Dynamo Stone      |  2 M-Stone Piece     |
+|  2 Dynamo Stone      |  1 Sharp Spike       |
+|  2 Dynamo Stone      |  1 Sharp Spike       |
+|  2 Dynamo Stone      |  1 Windmill          |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  4 Dynamo Stone      |  1 Sharp Spike       |
+|  4 Dynamo Stone      |  1 Dynamo Stone      |
+|  4 Dynamo Stone      |  1 Windmill          |
+|  4 Dynamo Stone      |  1 Windmill          |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  6 Dynamo Stone      |  2 Sharp Spike       |
+|  6 Dynamo Stone      |  2 Dynamo Stone      |
+|  3 Missile           |  1 Windmill          |
+|  3 Missile           |  2 Windmill          |
++----------------------+----------------------+
+
++----------------------+
+| Tri-Face             |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Curse Spike       |  3 Poison Powder     |
+|  1 Curse Spike       |  2 Dead Spirit       |
+|  2 Curse Spike       |  2 Curse Spike       |
+|  2 Curse Spike       |  2 Curse Spike       |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  2 Curse Spike       |  6 Poison Powder     |
+|  2 Curse Spike       |  4 Dead Spirit       |
+|  3 Curse Spike       |  2 Curse Spike       |
+|  3 Curse Spike       |  3 Curse Spike       |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  6 Curse Spike       |  8 Poison Powder     |
+|  6 Curse Spike       |  8 Curse Spike       |
+|  8 Curse Spike       |  3 Star Fragment     |
+|  8 Curse Spike       |  3 Star Fragment     |
++----------------------+----------------------+
+
++----------------------+
+| Grand Mantis         |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 128      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  2 Sharp Spike       |  1 Sharp Spike       |
+|  2 Sharp Spike       |  2 Sharp Spike       |
+|  2 Sharp Spike       |  1 Curse Spike       |
+|  2 Sharp Spike       |  1 Water Crystal     |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  4 Sharp Spike       |  3 Sharp Spike       |
+|  4 Sharp Spike       |  4 Sharp Spike       |
+|  4 Sharp Spike       |  2 Curse Spike       |
+|  4 Sharp Spike       |  2 Water Crystal     |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  8 Sharp Spike       |  6 Sharp Spike       |
+|  8 Sharp Spike       |  2 Water Crystal     |
+|  8 Sharp Spike       |  3 Water Crystal     |
+|  8 Sharp Spike       |  4 Water Crystal     |
++----------------------+----------------------+
+
++----------------------+
+| Krysta               |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:   0      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  0                   |  1 Elem Guard        |
+|  0                   |  1 Elem Guard        |
+|  0                   |  1 Elem Guard        |
+|  0                   |  1 Elem Guard        |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  0                   |  1 Elem Guard        |
+|  0                   |  1 Elem Guard        |
+|  0                   |  1 Elem Guard        |
+|  0                   |  1 Elem Guard        |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  0                   |  1 Elem Guard        |
+|  0                   |  1 Elem Guard        |
+|  0                   |  1 Elem Guard        |
+|  0                   |  1 Elem Guard        |
++----------------------+----------------------+
+
++----------------------+
+| Lefty                |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Life Ring         |  3 M-Stone Piece     |
+|  1 Life Ring         |  4 M-Stone Piece     |
+|  1 Life Ring         |  1 Life Ring         |
+|  1 Life Ring         |  1 Life Ring         |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Life Ring         |  1 Life Ring         |
+|  1 Life Ring         |  4 Magic Stone       |
+|  1 Life Ring         |  6 Magic Stone       |
+|  1 Life Ring         |  1 Regen Ring        |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  2 Life Ring         |  2 Life Ring         |
+|  2 Life Ring         |  4 Wizard Stone      |
+|  2 Life Ring         |  1 Regen Ring        |
+|  2 Life Ring         |  2 Regen Ring        |
++----------------------+----------------------+
+
++----------------------+
+| Righty               |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  4 Magic Stone       |  3 M-Stone Piece     |
+|  4 Magic Stone       |  4 M-Stone Piece     |
+|  4 Magic Stone       |  6 M-Stone Piece     |
+|  4 Magic Stone       |  1 Rune Armlet       |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  4 Wizard Stone      |  3 Magic Stone       |
+|  4 Wizard Stone      |  4 Magic Stone       |
+|  4 Wizard Stone      |  6 Magic Stone       |
+|  4 Wizard Stone      |  1 Rune Armlet       |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Rune Armlet       |  3 Wizard Stone      |
+|  1 Rune Armlet       |  5 Wizard Stone      |
+|  1 Rune Armlet       |  1 Rune Armlet       |
+|  1 Rune Armlet       |  2 Rune Armlet       |
++----------------------+----------------------+
+
++----------------------+
+| Blue Dragon          |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Fury Fragment     |  4 Dragon Fang       |
+|  1 Fury Fragment     |  3 Dragon Skin       |
+|  2 Fury Fragment     |  1 Fury Fragment     |
+|  2 Fury Fragment     |  2 Fury Fragment     |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Fury Fragment     |  6 Dragon Fang       |
+|  1 Fury Fragment     |  6 Dragon Skin       |
+|  2 Fury Fragment     |  2 Fury Fragment     |
+|  2 Fury Fragment     |  2 Fury Fragment     |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Fury Fragment     |  8 Dragon Fang       |
+|  1 Fury Fragment     |  8 Dragon Skin       |
+|  2 Fury Fragment     |  4 Fury Fragment     |
+|  2 Fury Fragment     |  6 Fury Fragment     |
++----------------------+----------------------+
+
++----------------------+
+| Forbidden            |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Dead Spirit       |  1 Betrayal Sword    |
+|  1 Dead Spirit       |  1 Dead Spirit       |
+|  1 Dead Spirit       |  1 Zombie Powder     |
+|  1 Dead Spirit       |  2 Zombie Powder     |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  2 Dead Spirit       |  2 Dead Spirit       |
+|  2 Dead Spirit       |  3 Zombie Powder     |
+|  2 Dead Spirit       |  1 Curse Spike       |
+|  2 Dead Spirit       |  2 Curse Spike       |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  3 Dead Spirit       |  2 Curse Spike       |
+|  3 Dead Spirit       |  5 Zombie Powder     |
+|  3 Dead Spirit       |  3 Curse Spike       |
+|  3 Dead Spirit       |  1 Force Armlet      |
++----------------------+----------------------+
+
++----------------------+
+| Bomb                 |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty:  64      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Bomb Fragment     |  1 M-Stone Piece     |
+|  1 Bomb Fragment     |  2 M-Stone Piece     |
+|  1 Bomb Fragment     |  1 Bomb Fragment     |
+|  2 Bomb Fragment     |  2 Bomb Fragment     |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  2 Bomb Fragment     |  1 Bomb Fragment     |
+|  2 Bomb Fragment     |  2 Bomb Fragment     |
+|  3 Bomb Fragment     |  2 Magic Stone       |
+|  3 Bomb Fragment     |  2 Magic Stone       |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  2 Bomb Fragment     |  2 Bomb Fragment     |
+|  2 Bomb Fragment     |  2 Bomb Fragment     |
+|  1 Bomb Spirit       |  3 Bomb Fragment     |
+|  1 Bomb Spirit       |  3 Bomb Fragment     |
++----------------------+----------------------+
+
++----------------------+
+| Abyss Worm           |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  3 Magic Stone       |  6 M-Stone Piece     |
+|  1 Windmill          |  3 Magic Stone       |
+|  1 Windmill          |  1 Windmill          |
+|  1 Windmill          |  1 Windmill          |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  2 Windmill          |  6 Magic Stone       |
+|  2 Windmill          |  4 Wizard Stone      |
+|  2 Windmill          |  2 Windmill          |
+|  2 Windmill          |  2 Windmill          |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  4 Windmill          |  2 Windmill          |
+|  4 Windmill          |  1 Windmill          |
+|  4 Windmill          |  3 Windmill          |
+|  4 Windmill          |  4 Windmill          |
++----------------------+----------------------+
+
++----------------------+
+| Ochu                 |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  2 Ochu Tentacle     |  2 Magic Stone       |
+|  2 Ochu Tentacle     |  1 Ochu Tentacle     |
+|  2 Ochu Tentacle     |  3 Magic Stone       |
+|  2 Ochu Tentacle     |  2 Ochu Tentacle     |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  4 Ochu Tentacle     |  3 Ochu Tentacle     |
+|  4 Ochu Tentacle     |  4 Ochu Tentacle     |
+|  4 Ochu Tentacle     |  6 Magic Stone       |
+|  4 Ochu Tentacle     |  8 Magic Stone       |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  8 Ochu Tentacle     |  8 Ochu Tentacle     |
+|  8 Ochu Tentacle     |  8 Wizard Stone      |
+|  8 Ochu Tentacle     |  8 Wizard Stone      |
+|  8 Ochu Tentacle     |  1 Force Armlet      |
++----------------------+----------------------+
+
++----------------------+
+| Adamantoise          |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 255      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Whisper           |  1 Turtle Shell      |
+|  1 Whisper           |  2 Turtle Shell      |
+|  1 Whisper           |  1 Whisper           |
+|  1 Whisper           |  1 Orihalcon         |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Whisper           |  2 Turtle Shell      |
+|  1 Whisper           |  1 Orihalcon         |
+|  2 Whisper           |  1 Orihalcon         |
+|  2 Whisper           |  1 Adamantine        |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  3 Orihalcon         |  1 Adamantine        |
+|  3 Whisper           |  1 Adamantine        |
+|  4 Whisper           |  1 Adamantine        |
+|  4 Whisper           |  1 Adamantine        |
++----------------------+----------------------+
+
++----------------------+
+| Chimera              |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  2 Red Fang          |  1 Water Crystal     |
+|  2 Red Fang          |  2 Water Crystal     |
+|  2 Red Fang          |  2 Red Fang          |
+|  2 Red Fang          |  2 Red Fang          |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  4 Red Fang          |  2 Water Crystal     |
+|  4 Red Fang          |  4 Red Fang          |
+|  4 Red Fang          |  1 Star Fragment     |
+|  4 Red Fang          |  2 Star Fragment     |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  8 Red Fang          |  6 Water Crystal     |
+|  8 Red Fang          |  6 Red Fang          |
+|  8 Red Fang          |  3 Regen Ring        |
+|  8 Red Fang          |  3 Star Fragment     |
++----------------------+----------------------+
+
++----------------------+
+| Malboro              |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Malboro Tentacle  |  1 Malboro Tentacle  |
+|  1 Malboro Tentacle  |  2 Curse Spike       |
+|  2 Malboro Tentacle  |  3 Curse Spike       |
+|  2 Malboro Tentacle  |  4 Curse Spike       |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Malboro Tentacle  |  2 Malboro Tentacle  |
+|  2 Malboro Tentacle  |  3 Curse Spike       |
+|  3 Malboro Tentacle  |  4 Curse Spike       |
+|  4 Malboro Tentacle  |  5 Curse Spike       |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  2 Malboro Tentacle  |  8 Malboro Tentacle  |
+|  2 Malboro Tentacle  | 10 Curse Spike       |
+|  4 Malboro Tentacle  |  1 Hypno Crown       |
+|  4 Malboro Tentacle  |  2 Hypno Crown       |
++----------------------+----------------------+
+
++----------------------+
+| Iron Giant           |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Star Fragment     |  3 Wizard Stone      |
+|  1 Star Fragment     |  3 Wizard Stone      |
+|  1 Star Fragment     |  1 Star Fragment     |
+|  1 Star Fragment     |  1 Star Fragment     |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Star Fragment     |  4 Running Fire      |
+|  2 Star Fragment     |  1 Star Fragment     |
+|  2 Star Fragment     |  2 Star Fragment     |
+|  3 Star Fragment     |  3 Star Fragment     |
++----------------------+----------------------+
+| Level 40:            | Level 40:            |
+|  2 Star Fragment     |  8 Running Fire      |
+|  2 Star Fragment     |  2 Star Fragment     |
+|  4 Star Fragment     |  4 Star Fragment     |
+|  4 Star Fragment     |  4 Star Fragment     |
++----------------------+----------------------+
+
++----------------------+
+| Behemoth             |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Barrier           |  3 Wizard Stone      |
+|  1 Barrier           |  3 Wizard Stone      |
+|  1 Barrier           |  1 Barrier           |
+|  1 Barrier           |  1 Barrier           |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Barrier           |  1 Barrier           |
+|  1 Barrier           |  1 Giant's Ring      |
+|  1 Barrier           |  1 Energy Crystal    |
+|  1 Barrier           |  2 Energy Crystal    |
++----------------------+----------------------+
+| Level 40:            | Level 40:            |
+|  2 Barrier           |  2 Barrier           |
+|  2 Barrier           |  1 Giant's Ring      |
+|  2 Barrier           |  2 Energy Crystal    |
+|  2 Barrier           |  3 Energy Crystal    |
++----------------------+----------------------+
+
++----------------------+
+| T-Rexaur             |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Dino Bone         |  1 Dino Bone         |
+|  1 Dino Bone         |  8 M-Stone Piece     |
+|  1 Dino Bone         |  4 Magic Stone       |
+|  2 Dino Bone         |  2 Dino Bone         |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  3 Dino Bone         |  3 Dino Bone         |
+|  3 Dino Bone         |  6 Dragon Fang       |
+|  4 Dino Bone         |  2 Dino Bone         |
+|  4 Dino Bone         |  4 Dino Bone         |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  8 Dino Bone         |  6 Dino Bone         |
+|  8 Dino Bone         |  2 Star Fragment     |
+| 10 Dino Bone         |  8 Dino Bone         |
+| 10 Dino Bone         |  6 Star Fragment     |
++----------------------+----------------------+
+
++----------------------+
+| Ruby Dragon          |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Inferno Fang      |  1 Inferno Fang      |
+|  1 Inferno Fang      |  2 Inferno Fang      |
+|  2 Inferno Fang      |  2 Fury Fragment     |
+|  2 Inferno Fang      |  1 Star Fragment     |
++----------------------+----------------------+
+| Level 35:            | Level 35:            |
+|  2 Inferno Fang      |  2 Inferno Fang      |
+|  2 Inferno Fang      |  2 Fury Fragment     |
+|  3 Inferno Fang      |  1 Star Fragment     |
+|  3 Inferno Fang      |  1 Energy Crystal    |
++----------------------+----------------------+
+| Level 45:            | Level 45:            |
+|  4 Inferno Fang      |  2 Fury Fragment     |
+|  4 Inferno Fang      |  2 Energy Crystal    |
+|  5 Inferno Fang      |  3 Fury Fragment     |
+|  5 Inferno Fang      |  4 Fury Fragment     |
++----------------------+----------------------+
+
++----------------------+
+| Grendel              |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 255      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Dragon Fin        |  1 Dragon Fang       |
+|  1 Dragon Fin        |  1 Dragon Fin        |
+|  1 Dragon Fin        |  1 Dragon Skin       |
+|  1 Dragon Fin        |  2 Dragon Fang       |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  2 Dragon Fin        |  2 Dragon Fin        |
+|  2 Dragon Fin        |  2 Dragon Fang       |
+|  2 Dragon Fin        |  1 Fury Fragment     |
+|  2 Dragon Fin        |  1 Fury Fragment     |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  4 Dragon Fin        |  2 Dragon Fin        |
+|  4 Dragon Fin        |  4 Dragon Fin        |
+|  1 Power Wrist       |  2 Fury Fragment     |
+|  1 Power Wrist       |  2 Fury Fragment     |
++----------------------+----------------------+
+
++----------------------+
+| Vysage               |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Lightweight       |  6 M-Stone Piece     |
+|  1 Lightweight       |  2 Lightweight       |
+|  1 Lightweight       |  6 M-Stone Piece     |
+|  1 Lightweight       |  6 M-Stone Piece     |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  2 Lightweight       |  6 Magic Stone       |
+|  2 Lightweight       |  2 Lightweight       |
+|  2 Lightweight       |  6 Magic Stone       |
+|  2 Lightweight       |  6 Magic Stone       |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  6 Lightweight       |  5 Wizard Stone      |
+|  6 Lightweight       |  4 Lightweight       |
+|  8 Lightweight       |  6 Lightweight       |
+|  8 Lightweight       |  8 Lightweight       |
++----------------------+----------------------+
+
++----------------------+
+| Cactuar              |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  2 Cactus Thorn      |  1 Cactus Thorn      |
+|  2 Cactus Thorn      |  2 Cactus Thorn      |
+|  2 Cactus Thorn      |  3 Cactus Thorn      |
+|  2 Cactus Thorn      |  2 Lightweight       |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  2 Cactus Thorn      |  1 Cactus Thorn      |
+|  2 Cactus Thorn      |  2 Cactus Thorn      |
+|  3 Cactus Thorn      |  4 Cactus Thorn      |
+|  3 Cactus Thorn      |  4 Lightweight       |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  3 Cactus Thorn      |  2 Cactus Thorn      |
+|  3 Cactus Thorn      |  3 Cactus Thorn      |
+|  4 Cactus Thorn      |  4 Cactus Thorn      |
+|  4 Cactus Thorn      |  1 Jet Engine        |
++----------------------+----------------------+
+
++----------------------+
+| Tonberry             |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  16      | Difficulty: 128      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Chef's Knife      |  1 Chef's Knife      |
+|  1 Chef's Knife      |  1 Chef's Knife      |
+|  1 Chef's Knife      |  1 Chef's Knife      |
+|  1 Chef's Knife      |  1 Chef's Knife      |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Chef's Knife      |  1 Chef's Knife      |
+|  1 Chef's Knife      |  1 Chef's Knife      |
+|  1 Chef's Knife      |  1 Chef's Knife      |
+|  1 Chef's Knife      |  1 Chef's Knife      |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Chef's Knife      |  1 Chef's Knife      |
+|  1 Chef's Knife      |  1 Chef's Knife      |
+|  1 Chef's Knife      |  1 Chef's Knife      |
+|  1 Chef's Knife      |  1 Chef's Knife      |
++----------------------+----------------------+
+
++----------------------+
+| Torama               |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Regen Ring        |  2 Wizard Stone      |
+|  1 Regen Ring        |  2 Wizard Stone      |
+|  1 Regen Ring        |  2 Life Ring         |
+|  1 Regen Ring        |  2 Life Ring         |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  2 Regen Ring        |  1 Regen Ring        |
+|  2 Regen Ring        |  2 Regen Ring        |
+|  2 Regen Ring        |  1 Moon Stone        |
+|  2 Regen Ring        |  2 Moon Stone        |
++----------------------+----------------------+
+| Level 40:            | Level 40:            |
+|  4 Regen Ring        |  2 Regen Ring        |
+|  4 Regen Ring        |  1 Moon Stone        |
+|  4 Regen Ring        |  3 Regen Ring        |
+|  4 Regen Ring        |  2 Moon Stone        |
++----------------------+----------------------+
+
++----------------------+
+| Funguar              |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 128      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Sleep Powder      |  1 M-Stone Piece     |
+|  1 Sleep Powder      |  1 M-Stone Piece     |
+|  1 Sleep Powder      |  1 Sleep Powder      |
+|  1 Sleep Powder      |  1 Sleep Powder      |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  2 Sleep Powder      |  1 Magic Stone       |
+|  2 Sleep Powder      |  1 Magic Stone       |
+|  2 Sleep Powder      |  2 Sleep Powder      |
+|  2 Sleep Powder      |  2 Sleep Powder      |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  6 Sleep Powder      |  1 Wizard Stone      |
+|  6 Sleep Powder      |  1 Sleep Powder      |
+|  6 Sleep Powder      |  3 Sleep Powder      |
+|  6 Sleep Powder      |  4 Sleep Powder      |
++----------------------+----------------------+
+
++----------------------+
+| Imp                  |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  4 Poison Powder     |  2 Dead Spirit       |
+|  4 Poison Powder     |  2 Curse Spike       |
+|  4 Poison Powder     |  2 Curse Spike       |
+|  4 Poison Powder     |  2 Curse Spike       |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  8 Poison Powder     |  4 Dead Spirit       |
+|  8 Poison Powder     |  4 Curse Spike       |
+|  8 Poison Powder     |  6 Dead Spirit       |
+|  8 Poison Powder     |  6 Dead Spirit       |
++----------------------+----------------------+
+| Level 40:            | Level 40:            |
+| 12 Poison Powder     |  4 Dead Spirit       |
+| 12 Poison Powder     |  4 Curse Spike       |
+| 12 Poison Powder     |  2 Moon Stone        |
+| 12 Poison Powder     |  2 Moon Stone        |
++----------------------+----------------------+
+
++----------------------+
+| PuPu                 |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:   0      | Difficulty:   0      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+
++----------------------+
+| Ifrit                |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:   0      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  0                   |  3 G-Returner        |
+|  0                   |  4 G-Returner        |
+|  0                   |  5 G-Returner        |
+|  0                   |  6 G-Returner        |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  0                   |  3 G-Returner        |
+|  0                   |  4 G-Returner        |
+|  0                   |  5 G-Returner        |
+|  0                   |  6 G-Returner        |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  0                   |  3 G-Returner        |
+|  0                   |  4 G-Returner        |
+|  0                   |  5 G-Returner        |
+|  0                   |  6 G-Returner        |
++----------------------+----------------------+
+
++----------------------+
+| Minotaur             |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:   0      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  0                   |  8 G-Returner        |
+|  0                   |  8 G-Returner        |
+|  0                   |  8 G-Returner        |
+|  0                   |  8 G-Returner        |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  0                   |  8 G-Returner        |
+|  0                   |  8 G-Returner        |
+|  0                   |  8 G-Returner        |
+|  0                   |  8 G-Returner        |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  0                   |  8 G-Returner        |
+|  0                   |  8 G-Returner        |
+|  0                   |  8 G-Returner        |
+|  0                   |  8 G-Returner        |
++----------------------+----------------------+
+
++----------------------+
+| Sacred               |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:   0      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  0                   |  8 G-Hi-Potion       |
+|  0                   |  8 G-Hi-Potion       |
+|  0                   |  8 G-Hi-Potion       |
+|  0                   |  8 G-Hi-Potion       |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  0                   |  8 G-Hi-Potion       |
+|  0                   |  8 G-Hi-Potion       |
+|  0                   |  8 G-Hi-Potion       |
+|  0                   |  8 G-Hi-Potion       |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  0                   |  8 G-Hi-Potion       |
+|  0                   |  8 G-Hi-Potion       |
+|  0                   |  8 G-Hi-Potion       |
+|  0                   |  8 G-Hi-Potion       |
++----------------------+----------------------+
+
++----------------------+
+| Base Leader          |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Tent              |  2 Potion            |
+|  1 Tent              |  1 Phoenix Down      |
+|  1 Cottage           |  8 Shotgun Ammo      |
+|  1 Cottage           |  1 Cottage           |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Tent              |  1 Potion            |
+|  1 Tent              |  1 Phoenix Down      |
+|  1 Cottage           |  1 Hi-Potion         |
+|  1 Cottage           |  1 Cottage           |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Tent              |  3 Potion            |
+|  1 Tent              |  1 Hi-Potion         |
+|  1 Cottage           |  1 Cottage           |
+|  1 Cottage           |  1 Cottage           |
++----------------------+----------------------+
+
++----------------------+
+| Cerberus             |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Spd-J Scroll      |  8 G-Returner        |
+|  1 Spd-J Scroll      |  8 G-Returner        |
+|  1 Spd-J Scroll      |  8 G-Returner        |
+|  1 Spd-J Scroll      |  8 G-Returner        |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Spd-J Scroll      |  8 G-Returner        |
+|  1 Spd-J Scroll      |  8 G-Returner        |
+|  1 Spd-J Scroll      |  8 G-Returner        |
+|  1 Spd-J Scroll      |  8 G-Returner        |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Spd-J Scroll      |  8 G-Returner        |
+|  1 Spd-J Scroll      |  8 G-Returner        |
+|  1 Spd-J Scroll      |  8 G-Returner        |
+|  1 Spd-J Scroll      |  8 G-Returner        |
++----------------------+----------------------+
+
++----------------------+
+| Diablos              |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:   0      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  0                   |  8 G-Returner        |
+|  0                   |  8 G-Returner        |
+|  0                   |  8 G-Returner        |
+|  0                   |  8 G-Returner        |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  0                   |  8 G-Returner        |
+|  0                   |  8 G-Returner        |
+|  0                   |  8 G-Returner        |
+|  0                   |  8 G-Returner        |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  0                   |  4 Hero              |
+|  0                   |  4 Hero              |
+|  0                   |  4 Hero              |
+|  0                   |  4 Hero              |
++----------------------+----------------------+
+
++----------------------+
+| Bahamut              |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  32      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Hyper Wrist       |  1 Hyper Wrist       |
+|  1 Hyper Wrist       |  1 Hyper Wrist       |
+|  1 Hyper Wrist       |  1 Hyper Wrist       |
+|  1 Hyper Wrist       |  1 Hyper Wrist       |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Hyper Wrist       |  1 Hyper Wrist       |
+|  1 Hyper Wrist       |  1 Hyper Wrist       |
+|  1 Hyper Wrist       |  1 Hyper Wrist       |
+|  1 Hyper Wrist       |  1 Hyper Wrist       |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Hyper Wrist       |  1 Hyper Wrist       |
+|  1 Hyper Wrist       |  1 Hyper Wrist       |
+|  1 Hyper Wrist       |  1 Hyper Wrist       |
+|  1 Hyper Wrist       |  1 Hyper Wrist       |
++----------------------+----------------------+
+
++----------------------+
+| NORG Pod             |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:   0      | Difficulty:   0      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+
++----------------------+
+| Garden Faculty       |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:   0      | Difficulty:   0      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+
++----------------------+
+| Odin                 |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Luck-J Scroll     |  8 G-Mega-Potion     |
+|  1 Luck-J Scroll     |  8 G-Mega-Potion     |
+|  1 Luck-J Scroll     |  8 G-Mega-Potion     |
+|  1 Luck-J Scroll     |  8 G-Mega-Potion     |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Luck-J Scroll     |  8 G-Mega-Potion     |
+|  1 Luck-J Scroll     |  8 G-Mega-Potion     |
+|  1 Luck-J Scroll     |  8 G-Mega-Potion     |
+|  1 Luck-J Scroll     |  8 G-Mega-Potion     |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Luck-J Scroll     |  8 G-Mega-Potion     |
+|  1 Luck-J Scroll     |  8 G-Mega-Potion     |
+|  1 Luck-J Scroll     |  8 G-Mega-Potion     |
+|  1 Luck-J Scroll     |  8 G-Mega-Potion     |
++----------------------+----------------------+
+
++----------------------+
+| G-Soldier            |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 128      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Potion            |  1 Potion            |
+|  1 Potion            |  1 Potion            |
+|  1 Phoenix Down      |  8 Normal Ammo       |
+|  1 Phoenix Down      |  1 Phoenix Down      |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Potion            |  1 Potion            |
+|  1 Phoenix Down      |  1 Potion            |
+|  1 Hi-Potion         |  1 Phoenix Down      |
+|  1 Hi-Potion         |  1 Phoenix Down      |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Hi-Potion         |  2 Potion            |
+|  2 Phoenix Down      |  2 Potion            |
+|  2 Phoenix Down      |  2 Phoenix Down      |
+|  2 Phoenix Down      |  2 Phoenix Down      |
++----------------------+----------------------+
+
++----------------------+
+| Elite Soldier        |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 152      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Tent              |  2 Potion            |
+|  1 Tent              |  1 Phoenix Down      |
+|  1 Cottage           |  8 Shotgun Ammo      |
+|  1 Cottage           |  1 Cottage           |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Tent              |  1 Potion            |
+|  1 Cottage           |  1 Phoenix Down      |
+|  1 Cottage           |  1 Hi-Potion         |
+|  1 Cottage           |  1 Cottage           |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Cottage           |  3 Potion            |
+|  1 Cottage           |  1 Hi-Potion         |
+|  1 Cottage           |  1 Cottage           |
+|  1 Cottage           |  1 Cottage           |
++----------------------+----------------------+
+
++----------------------+
+| Wedge                |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  3 Cottage           |  2 Cottage           |
+|  3 Cottage           |  2 Cottage           |
+|  3 Cottage           |  2 Cottage           |
+|  3 Cottage           |  2 Cottage           |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  3 Cottage           |  2 Cottage           |
+|  3 Cottage           |  2 Cottage           |
+|  3 Cottage           |  2 Cottage           |
+|  3 Cottage           |  2 Cottage           |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  3 Cottage           |  2 Cottage           |
+|  3 Cottage           |  2 Cottage           |
+|  3 Cottage           |  2 Cottage           |
+|  3 Cottage           |  2 Cottage           |
++----------------------+----------------------+
+
++----------------------+
+| Biggs                |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  3 Elixir            |  2 Elixir            |
+|  3 Elixir            |  2 Elixir            |
+|  3 Elixir            |  2 Elixir            |
+|  3 Elixir            |  2 Elixir            |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  3 Elixir            |  2 Elixir            |
+|  3 Elixir            |  2 Elixir            |
+|  3 Elixir            |  2 Elixir            |
+|  3 Elixir            |  2 Elixir            |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  3 Elixir            |  2 Elixir            |
+|  3 Elixir            |  2 Elixir            |
+|  3 Elixir            |  2 Elixir            |
+|  3 Elixir            |  2 Elixir            |
++----------------------+----------------------+
+
++----------------------+
+| Fake President       |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:   0      | Difficulty:   0      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+
++----------------------+
+| Guard                |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 192      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Potion            |  1 Potion            |
+|  1 Phoenix Down      |  1 Phoenix Down      |
+|  1 Remedy            |  1 Remedy            |
+|  1 Remedy            |  1 Remedy            |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Potion            |  1 Potion            |
+|  1 Phoenix Down      |  1 Phoenix Down      |
+|  1 Remedy            |  1 Remedy            |
+|  1 Remedy            |  1 Remedy            |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Potion            |  1 Potion            |
+|  1 Phoenix Down      |  1 Phoenix Down      |
+|  1 Remedy            |  1 Remedy            |
+|  1 Remedy            |  1 Remedy            |
++----------------------+----------------------+
+
++----------------------+
+| NORG                 |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Circlet           |  8 Wizard Stone      |
+|  1 Circlet           |  8 Wizard Stone      |
+|  1 Circlet           |  8 Wizard Stone      |
+|  1 Circlet           |  8 Wizard Stone      |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Circlet           |  8 Wizard Stone      |
+|  1 Circlet           |  8 Wizard Stone      |
+|  1 Circlet           |  8 Wizard Stone      |
+|  1 Circlet           |  8 Wizard Stone      |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Circlet           |  8 Wizard Stone      |
+|  1 Circlet           |  8 Wizard Stone      |
+|  1 Circlet           |  8 Wizard Stone      |
+|  1 Circlet           |  8 Wizard Stone      |
++----------------------+----------------------+
+
++----------------------+
+| Esthar Soldier       |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 128      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Potion            |  1 Potion            |
+|  1 Potion            |  1 Potion            |
+|  1 Potion            |  1 Phoenix Down      |
+|  1 Potion            |  1 Phoenix Down      |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Potion            |  1 Potion            |
+|  2 Potion            |  1 Potion            |
+|  2 Potion            |  1 Phoenix Down      |
+|  2 Potion            |  1 Phoenix Down      |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Hi-Potion         |  1 Potion            |
+|  1 Hi-Potion         |  1 Hi-Potion         |
+|  1 Hi-Potion         |  1 Phoenix Down      |
+|  1 Hi-Potion         |  1 Phoenix Down      |
++----------------------+----------------------+
+
++----------------------+
+| Esthar Soldier       |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 152      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Phoenix Down      |  2 Potion            |
+|  1 Phoenix Down      |  1 Phoenix Down      |
+|  1 Phoenix Down      |  1 Tent              |
+|  1 Phoenix Down      |  1 Cottage           |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Phoenix Down      |  2 Potion            |
+|  2 Phoenix Down      |  1 Phoenix Down      |
+|  2 Phoenix Down      |  1 Tent              |
+|  2 Phoenix Down      |  1 Cottage           |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  2 Phoenix Down      |  2 Potion            |
+|  2 Phoenix Down      |  1 Hi-Potion         |
+|  2 Phoenix Down      |  1 Tent              |
+|  2 Phoenix Down      |  1 Cottage           |
++----------------------+----------------------+
+
++----------------------+
+| Right Orb            |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Spr Up            |  8 Wizard Stone      |
+|  2 Spr Up            |  8 Wizard Stone      |
+|  3 Spr Up            |  8 Wizard Stone      |
+|  4 Spr Up            |  8 Wizard Stone      |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Spr Up            |  8 Wizard Stone      |
+|  2 Spr Up            |  8 Wizard Stone      |
+|  3 Spr Up            |  8 Wizard Stone      |
+|  4 Spr Up            |  8 Wizard Stone      |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Spr Up            |  8 Wizard Stone      |
+|  2 Spr Up            |  8 Wizard Stone      |
+|  3 Spr Up            |  8 Wizard Stone      |
+|  4 Spr Up            |  8 Wizard Stone      |
++----------------------+----------------------+
+
++----------------------+
+| Left Orb             |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Mag Up            |  8 Wizard Stone      |
+|  2 Mag Up            |  8 Wizard Stone      |
+|  3 Mag Up            |  8 Wizard Stone      |
+|  4 Mag Up            |  8 Wizard Stone      |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Mag Up            |  8 Wizard Stone      |
+|  2 Mag Up            |  8 Wizard Stone      |
+|  3 Mag Up            |  8 Wizard Stone      |
+|  4 Mag Up            |  8 Wizard Stone      |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Mag Up            |  8 Wizard Stone      |
+|  2 Mag Up            |  8 Wizard Stone      |
+|  3 Mag Up            |  8 Wizard Stone      |
+|  4 Mag Up            |  8 Wizard Stone      |
++----------------------+----------------------+
+
++----------------------+
+| Gunblade             |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Vit Up            |  8 Wizard Stone      |
+|  2 Vit Up            |  8 Wizard Stone      |
+|  3 Vit Up            |  8 Wizard Stone      |
+|  4 Vit Up            |  8 Wizard Stone      |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Vit Up            |  8 Wizard Stone      |
+|  2 Vit Up            |  8 Wizard Stone      |
+|  3 Vit Up            |  8 Wizard Stone      |
+|  4 Vit Up            |  8 Wizard Stone      |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Vit Up            |  8 Wizard Stone      |
+|  2 Vit Up            |  8 Wizard Stone      |
+|  3 Vit Up            |  8 Wizard Stone      |
+|  4 Vit Up            |  8 Wizard Stone      |
++----------------------+----------------------+
+
++----------------------+
+| Tonberry King        |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:   0      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  0                   |  1 Royal Crown       |
+|  0                   |  1 Royal Crown       |
+|  0                   |  1 Royal Crown       |
+|  0                   |  1 Royal Crown       |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  0                   |  1 Royal Crown       |
+|  0                   |  1 Royal Crown       |
+|  0                   |  1 Royal Crown       |
+|  0                   |  1 Royal Crown       |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  0                   |  1 Royal Crown       |
+|  0                   |  1 Royal Crown       |
+|  0                   |  1 Royal Crown       |
+|  0                   |  1 Royal Crown       |
++----------------------+----------------------+
+
++----------------------+
+| Jumbo Cactuar        |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  32      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  3 Cactus Thorn      |  1 Gaea's Ring       |
+|  3 Cactus Thorn      |  1 Gaea's Ring       |
+|  4 Cactus Thorn      |  1 Gaea's Ring       |
+|  4 Cactus Thorn      |  1 Gaea's Ring       |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  3 Cactus Thorn      |  1 Gaea's Ring       |
+|  3 Cactus Thorn      |  1 Gaea's Ring       |
+|  4 Cactus Thorn      |  1 Gaea's Ring       |
+|  4 Cactus Thorn      |  1 Gaea's Ring       |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  3 Cactus Thorn      |  1 Gaea's Ring       |
+|  3 Cactus Thorn      |  1 Gaea's Ring       |
+|  4 Cactus Thorn      |  1 Gaea's Ring       |
+|  4 Cactus Thorn      |  1 Gaea's Ring       |
++----------------------+----------------------+
+
++----------------------+
+| Seifer               |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  16      | Difficulty:   0      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Hero              |  0                   |
+|  1 Hero              |  0                   |
+|  1 Hero              |  0                   |
+|  1 Hero              |  0                   |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Hero              |  0                   |
+|  1 Hero              |  0                   |
+|  1 Hero              |  0                   |
+|  1 Hero              |  0                   |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Hero              |  0                   |
+|  1 Hero              |  0                   |
+|  1 Hero              |  0                   |
+|  1 Hero              |  0                   |
++----------------------+----------------------+
+
++----------------------+
+| Seifer               |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  32      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  8 Mega Phoenix      |  8 Mega-Potion       |
+|  8 Mega Phoenix      |  8 Mega-Potion       |
+|  8 Mega Phoenix      |  8 Mega-Potion       |
+|  8 Mega Phoenix      |  8 Mega-Potion       |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  8 Mega Phoenix      |  8 Mega-Potion       |
+|  8 Mega Phoenix      |  8 Mega-Potion       |
+|  8 Mega Phoenix      |  8 Mega-Potion       |
+|  8 Mega Phoenix      |  8 Mega-Potion       |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  8 Mega Phoenix      |  8 Mega-Potion       |
+|  8 Mega Phoenix      |  8 Mega-Potion       |
+|  8 Mega Phoenix      |  8 Mega-Potion       |
+|  8 Mega Phoenix      |  8 Mega-Potion       |
++----------------------+----------------------+
+
++----------------------+
+| Seifer               |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  32      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Hero              |  1 Hero              |
+|  1 Hero              |  1 Hero              |
+|  1 Holy War          |  1 Holy War          |
+|  1 Holy War          |  1 Holy War          |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Hero              |  1 Hero              |
+|  1 Hero              |  1 Hero              |
+|  1 Holy War          |  1 Holy War          |
+|  1 Holy War          |  1 Holy War          |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Hero              |  1 Hero              |
+|  1 Hero              |  1 Hero              |
+|  1 Holy War          |  1 Holy War          |
+|  1 Holy War          |  1 Holy War          |
++----------------------+----------------------+
+
++----------------------+
+| Edea                 |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  32      | Difficulty:   0      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Elixir            |  0                   |
+|  1 Elixir            |  1                   |
+|  1 Elixir            |  0                   |
+|  1 Elixir            |  0                   |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Elixir            |  0                   |
+|  1 Elixir            |  0                   |
+|  1 Elixir            |  0                   |
+|  1 Elixir            |  0                   |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Elixir            |  0                   |
+|  1 Elixir            |  0                   |
+|  1 Elixir            |  0                   |
+|  1 Elixir            |  0                   |
++----------------------+----------------------+
+
++----------------------+
+| Propagator           |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  6 Wizard Stone      |  1 Shell Stone       |
+|  8 Wizard Stone      |  1 Protect Stone     |
+| 10 Wizard Stone      |  1 Aura Stone        |
+| 12 Wizard Stone      |  1 Death Stone       |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  6 Wizard Stone      |  1 Shell Stone       |
+|  8 Wizard Stone      |  1 Protect Stone     |
+| 10 Wizard Stone      |  1 Aura Stone        |
+| 12 Wizard Stone      |  1 Death Stone       |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  6 Wizard Stone      |  1 Shell Stone       |
+|  8 Wizard Stone      |  1 Protect Stone     |
+| 10 Wizard Stone      |  1 Aura Stone        |
+| 12 Wizard Stone      |  1 Death Stone       |
++----------------------+----------------------+
+
++----------------------+
+| Ultima Weapon        |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:   8      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Three Stars       | 100 Ultima Stone     |
+|  1 Three Stars       | 100 Ultima Stone     |
+|  1 Three Stars       | 100 Ultima Stone     |
+|  1 Three Stars       | 100 Ultima Stone     |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Three Stars       | 100 Ultima Stone     |
+|  1 Three Stars       | 100 Ultima Stone     |
+|  1 Three Stars       | 100 Ultima Stone     |
+|  1 Three Stars       | 100 Ultima Stone     |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Three Stars       | 100 Ultima Stone     |
+|  1 Three Stars       | 100 Ultima Stone     |
+|  1 Three Stars       | 100 Ultima Stone     |
+|  1 Three Stars       | 100 Ultima Stone     |
++----------------------+----------------------+
+
++----------------------+
+| Elvoret              |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  6 G-Returner        |  3 G-Returner        |
+|  6 G-Returner        |  4 G-Returner        |
+|  6 G-Returner        |  5 G-Returner        |
+|  6 G-Returner        |  6 G-Returner        |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  6 G-Returner        |  3 G-Returner        |
+|  6 G-Returner        |  4 G-Returner        |
+|  6 G-Returner        |  5 G-Returner        |
+|  6 G-Returner        |  6 G-Returner        |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  6 G-Returner        |  3 G-Returner        |
+|  6 G-Returner        |  4 G-Returner        |
+|  6 G-Returner        |  5 G-Returner        |
+|  6 G-Returner        |  6 G-Returner        |
++----------------------+----------------------+
+
++----------------------+
+| X-ATM092             |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty:   0      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  2 Elixir            |  0                   |
+|  2 Elixir            |  0                   |
+|  2 Elixir            |  0                   |
+|  2 Elixir            |  0                   |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  2 Elixir            |  0                   |
+|  2 Elixir            |  0                   |
+|  2 Elixir            |  0                   |
+|  2 Elixir            |  0                   |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  2 Elixir            |  0                   |
+|  2 Elixir            |  0                   |
+|  2 Elixir            |  0                   |
+|  2 Elixir            |  0                   |
++----------------------+----------------------+
+
++----------------------+
+| Iguion               |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  6 G-Returner        |  4 G-Returner        |
+|  6 G-Returner        |  4 G-Returner        |
+|  6 G-Returner        |  4 G-Returner        |
+|  6 G-Returner        |  4 G-Returner        |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  6 G-Returner        |  4 G-Returner        |
+|  6 G-Returner        |  4 G-Returner        |
+|  6 G-Returner        |  4 G-Returner        |
+|  6 G-Returner        |  4 G-Returner        |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  6 G-Returner        |  4 G-Returner        |
+|  6 G-Returner        |  4 G-Returner        |
+|  6 G-Returner        |  4 G-Returner        |
+|  6 G-Returner        |  4 G-Returner        |
++----------------------+----------------------+
+
++----------------------+
+| Gargantua            |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:   0      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  0                   |  1 Magic Armlet      |
+|  0                   |  1 Magic Armlet      |
+|  0                   |  1 Magic Armlet      |
+|  0                   |  1 Magic Armlet      |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  0                   |  1 Magic Armlet      |
+|  0                   |  1 Magic Armlet      |
+|  0                   |  1 Magic Armlet      |
+|  0                   |  1 Magic Armlet      |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  0                   |  1 Magic Armlet      |
+|  0                   |  1 Magic Armlet      |
+|  0                   |  1 Magic Armlet      |
+|  0                   |  1 Magic Armlet      |
++----------------------+----------------------+
+
++----------------------+
+| Granaldo             |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  8 Wizard Stone      |  4 Wizard Stone      |
+|  8 Wizard Stone      |  4 Wizard Stone      |
+|  8 Wizard Stone      |  4 Wizard Stone      |
+|  8 Wizard Stone      |  4 Wizard Stone      |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  8 Wizard Stone      |  4 Wizard Stone      |
+|  8 Wizard Stone      |  4 Wizard Stone      |
+|  8 Wizard Stone      |  4 Wizard Stone      |
+|  8 Wizard Stone      |  4 Wizard Stone      |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  8 Wizard Stone      |  4 Wizard Stone      |
+|  8 Wizard Stone      |  4 Wizard Stone      |
+|  8 Wizard Stone      |  4 Wizard Stone      |
+|  8 Wizard Stone      |  4 Wizard Stone      |
++----------------------+----------------------+
+
++----------------------+
+| Raldo                |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  8 Wizard Stone      |  4 Wizard Stone      |
+|  8 Wizard Stone      |  4 Wizard Stone      |
+|  8 Wizard Stone      |  4 Wizard Stone      |
+|  8 Wizard Stone      |  4 Wizard Stone      |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  8 Wizard Stone      |  4 Wizard Stone      |
+|  8 Wizard Stone      |  4 Wizard Stone      |
+|  8 Wizard Stone      |  4 Wizard Stone      |
+|  8 Wizard Stone      |  4 Wizard Stone      |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  8 Wizard Stone      |  4 Wizard Stone      |
+|  8 Wizard Stone      |  4 Wizard Stone      |
+|  8 Wizard Stone      |  4 Wizard Stone      |
+|  8 Wizard Stone      |  4 Wizard Stone      |
++----------------------+----------------------+
+
++----------------------+
+| Propagator           |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  6 Wizard Stone      |  1 Death Stone       |
+|  8 Wizard Stone      |  1 Holy Stone        |
+| 10 Wizard Stone      |  1 Ultima Stone      |
+| 12 Wizard Stone      |  1 Ultima Stone      |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  6 Wizard Stone      |  1 Death Stone       |
+|  8 Wizard Stone      |  1 Holy Stone        |
+| 10 Wizard Stone      |  1 Ultima Stone      |
+| 12 Wizard Stone      |  1 Ultima Stone      |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  6 Wizard Stone      |  1 Death Stone       |
+|  8 Wizard Stone      |  1 Holy Stone        |
+| 10 Wizard Stone      |  1 Ultima Stone      |
+| 12 Wizard Stone      |  1 Ultima Stone      |
++----------------------+----------------------+
+
++----------------------+
+| Propagator           |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  6 Wizard Stone      |  1 Flare Stone       |
+|  8 Wizard Stone      |  1 Meteor Stone      |
+| 10 Wizard Stone      |  1 Ultima Stone      |
+| 12 Wizard Stone      |  1 Ultima Stone      |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  6 Wizard Stone      |  1 Flare Stone       |
+|  8 Wizard Stone      |  1 Meteor Stone      |
+| 10 Wizard Stone      |  1 Ultima Stone      |
+| 12 Wizard Stone      |  1 Ultima Stone      |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  6 Wizard Stone      |  1 Flare Stone       |
+|  8 Wizard Stone      |  1 Meteor Stone      |
+| 10 Wizard Stone      |  1 Ultima Stone      |
+| 12 Wizard Stone      |  1 Ultima Stone      |
++----------------------+----------------------+
+
++----------------------+
+| Oilboyle             |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  4 Fuel              |  8 Wizard Stone      |
+|  4 Fuel              |  8 Wizard Stone      |
+|  4 Fuel              |  8 Wizard Stone      |
+|  4 Fuel              |  8 Wizard Stone      |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  4 Fuel              |  8 Wizard Stone      |
+|  4 Fuel              |  8 Wizard Stone      |
+|  4 Fuel              |  8 Wizard Stone      |
+|  4 Fuel              |  8 Wizard Stone      |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  8 Fuel              |  8 Wizard Stone      |
+|  8 Fuel              |  8 Wizard Stone      |
+|  2 Orihalcon         |  1 Orihalcon         |
+|  2 Orihalcon         |  2 Orihalcon         |
++----------------------+----------------------+
+
++----------------------+
+| Edea                 |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  32      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Royal Crown       |  1 Force Armlet      |
+|  1 Royal Crown       |  1 Force Armlet      |
+|  1 Royal Crown       |  1 Force Armlet      |
+|  1 Royal Crown       |  1 Force Armlet      |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Royal Crown       |  1 Force Armlet      |
+|  1 Royal Crown       |  1 Force Armlet      |
+|  1 Royal Crown       |  1 Force Armlet      |
+|  1 Royal Crown       |  1 Force Armlet      |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Royal Crown       |  1 Force Armlet      |
+|  1 Royal Crown       |  1 Force Armlet      |
+|  1 Royal Crown       |  1 Force Armlet      |
+|  1 Royal Crown       |  1 Force Armlet      |
++----------------------+----------------------+
+
++----------------------+
+| BGH251F2             |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:   0      | Difficulty:   0      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+
++----------------------+
+| BGH251F2             |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  32      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Adamantine        |  8 Running Fire      |
+|  1 Adamantine        |  8 Missile           |
+|  1 Adamantine        |  8 Missile           |
+|  1 Adamantine        |  8 Missile           |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Adamantine        |  8 Running Fire      |
+|  1 Adamantine        |  8 Missile           |
+|  1 Adamantine        |  8 Missile           |
+|  1 Adamantine        |  8 Missile           |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Adamantine        |  8 Running Fire      |
+|  1 Adamantine        |  8 Missile           |
+|  1 Adamantine        |  8 Missile           |
+|  1 Adamantine        |  8 Missile           |
++----------------------+----------------------+
+
++----------------------+
+| Abadon               |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  32      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Power Wrist       | 10 Flare Stone       |
+|  1 Power Wrist       | 10 Flare Stone       |
+|  1 Power Wrist       | 10 Flare Stone       |
+|  1 Power Wrist       | 10 Flare Stone       |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Power Wrist       | 10 Flare Stone       |
+|  1 Power Wrist       | 10 Flare Stone       |
+|  1 Power Wrist       | 10 Flare Stone       |
+|  1 Power Wrist       | 10 Flare Stone       |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Power Wrist       | 10 Flare Stone       |
+|  1 Power Wrist       | 10 Flare Stone       |
+|  1 Power Wrist       | 10 Flare Stone       |
+|  1 Power Wrist       | 10 Flare Stone       |
++----------------------+----------------------+
+
++----------------------+
+| Abadon               |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:   0      | Difficulty:   0      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+
++----------------------+
+| Mobile Type 8        |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  32      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  2 Laser Cannon      |  1 Laser Cannon      |
+|  2 Laser Cannon      |  2 Laser Cannon      |
+|  3 Laser Cannon      |  3 Laser Cannon      |
+|  4 Laser Cannon      |  4 Laser Cannon      |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Laser Cannon      |  1 Laser Cannon      |
+|  2 Laser Cannon      |  2 Laser Cannon      |
+|  3 Laser Cannon      |  3 Laser Cannon      |
+|  4 Laser Cannon      |  4 Laser Cannon      |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Laser Cannon      |  1 Laser Cannon      |
+|  2 Laser Cannon      |  2 Laser Cannon      |
+|  3 Laser Cannon      |  3 Laser Cannon      |
+|  4 Laser Cannon      |  4 Laser Cannon      |
++----------------------+----------------------+
+
++----------------------+
+| Left Probe           |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  32      | Difficulty:   0      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  2 Vit Up            |  0                   |
+|  2 Vit Up            |  0                   |
+|  4 Vit Up            |  0                   |
+|  4 Vit Up            |  0                   |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  2 Vit Up            |  0                   |
+|  2 Vit Up            |  0                   |
+|  4 Vit Up            |  0                   |
+|  4 Vit Up            |  0                   |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  2 Vit Up            |  0                   |
+|  2 Vit Up            |  0                   |
+|  4 Vit Up            |  0                   |
+|  4 Vit Up            |  0                   |
++----------------------+----------------------+
+
++----------------------+
+| Right Probe          |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  32      | Difficulty:   0      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  2 Str Up            |  0                   |
+|  2 Str Up            |  0                   |
+|  4 Str Up            |  0                   |
+|  4 Str Up            |  0                   |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  2 Str Up            |  0                   |
+|  2 Str Up            |  0                   |
+|  4 Str Up            |  0                   |
+|  4 Str Up            |  0                   |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  2 Str Up            |  0                   |
+|  2 Str Up            |  0                   |
+|  4 Str Up            |  0                   |
+|  4 Str Up            |  0                   |
++----------------------+----------------------+
+
++----------------------+
+| Paratrooper          |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 200      | Difficulty: 128      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Remedy            |  1 Potion            |
+|  1 Remedy            |  1 Phoenix Down      |
+|  1 Remedy            |  1 Remedy            |
+|  1 Remedy            |  1 Remedy            |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Remedy            |  1 Hi-Potion         |
+|  1 Remedy            |  1 Phoenix Down      |
+|  1 Remedy            |  1 Remedy            |
+|  1 Remedy            |  1 Remedy            |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Remedy            |  1 Hi-Potion         |
+|  1 Remedy            |  1 Phoenix Down      |
+|  1 Remedy            |  1 Remedy            |
+|  1 Remedy            |  1 Remedy            |
++----------------------+----------------------+
+
++----------------------+
+| Trauma               |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:   0      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  0                   |  1 Elem Atk          |
+|  0                   |  1 Elem Atk          |
+|  0                   |  1 Elem Atk          |
+|  0                   |  1 Elem Atk          |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  0                   |  1 Elem Atk          |
+|  0                   |  1 Elem Atk          |
+|  0                   |  1 Elem Atk          |
+|  0                   |  1 Elem Atk          |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  0                   |  1 Elem Atk          |
+|  0                   |  1 Elem Atk          |
+|  0                   |  1 Elem Atk          |
+|  0                   |  1 Elem Atk          |
++----------------------+----------------------+
+
++----------------------+
+| Droma                |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty:   0      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  2 Meteor Stone      |  0                   |
+|  2 Meteor Stone      |  0                   |
+|  2 Meteor Stone      |  0                   |
+|  2 Meteor Stone      |  0                   |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  2 Meteor Stone      |  0                   |
+|  2 Meteor Stone      |  0                   |
+|  2 Meteor Stone      |  0                   |
+|  2 Meteor Stone      |  0                   |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  2 Meteor Stone      |  0                   |
+|  2 Meteor Stone      |  0                   |
+|  2 Meteor Stone      |  0                   |
+|  2 Meteor Stone      |  0                   |
++----------------------+----------------------+
+
++----------------------+
+| Propagator           |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  6 Wizard Stone      |  1 Aura Stone        |
+|  8 Wizard Stone      |  1 Death Stone       |
+| 10 Wizard Stone      |  1 Ultima Stone      |
+| 12 Wizard Stone      |  1 Ultima Stone      |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  6 Wizard Stone      |  1 Aura Stone        |
+|  8 Wizard Stone      |  1 Death Stone       |
+| 10 Wizard Stone      |  1 Ultima Stone      |
+| 12 Wizard Stone      |  1 Ultima Stone      |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  6 Wizard Stone      |  1 Aura Stone        |
+|  8 Wizard Stone      |  1 Death Stone       |
+| 10 Wizard Stone      |  1 Ultima Stone      |
+| 12 Wizard Stone      |  1 Ultima Stone      |
++----------------------+----------------------+
+
++----------------------+
+| Adel                 |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  16      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Samantha Soul     |  1 Samantha Soul     |
+|  1 Samantha Soul     |  1 Samantha Soul     |
+|  1 Samantha Soul     |  1 Samantha Soul     |
+|  1 Samantha Soul     |  1 Samantha Soul     |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Samantha Soul     |  1 Samantha Soul     |
+|  1 Samantha Soul     |  1 Samantha Soul     |
+|  1 Samantha Soul     |  1 Samantha Soul     |
+|  1 Samantha Soul     |  1 Samantha Soul     |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Samantha Soul     |  1 Samantha Soul     |
+|  1 Samantha Soul     |  1 Samantha Soul     |
+|  1 Samantha Soul     |  1 Samantha Soul     |
+|  1 Samantha Soul     |  1 Samantha Soul     |
++----------------------+----------------------+
+
++----------------------+
+| Rinoa                |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty:   0      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  8 Megalixir         |  0                   |
+|  8 Megalixir         |  0                   |
+|  8 Megalixir         |  0                   |
+|  8 Megalixir         |  0                   |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  8 Megalixir         |  0                   |
+|  8 Megalixir         |  0                   |
+|  8 Megalixir         |  0                   |
+|  8 Megalixir         |  0                   |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  8 Megalixir         |  0                   |
+|  8 Megalixir         |  0                   |
+|  8 Megalixir         |  0                   |
+|  8 Megalixir         |  0                   |
++----------------------+----------------------+
+
++----------------------+
+| Omega Weapon         |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:   0      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  0                   |  1 Three Stars       |
+|  0                   |  1 Three Stars       |
+|  0                   |  1 Three Stars       |
+|  0                   |  1 Three Stars       |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  0                   |  1 Three Stars       |
+|  0                   |  1 Three Stars       |
+|  0                   |  1 Three Stars       |
+|  0                   |  1 Three Stars       |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  0                   |  1 Three Stars       |
+|  0                   |  1 Three Stars       |
+|  0                   |  1 Three Stars       |
+|  0                   |  1 Three Stars       |
++----------------------+----------------------+
+
++----------------------+
+| "Sorceress"          |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Meteor Stone      |  1 Flare Stone       |
+|  1 Ultima Stone      |  1 Holy Stone        |
+|  1 Ultima Stone      |  1 Meteor Stone      |
+|  1 Ultima Stone      |  1 Ultima Stone      |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Meteor Stone      |  1 Flare Stone       |
+|  1 Ultima Stone      |  1 Holy Stone        |
+|  1 Ultima Stone      |  1 Meteor Stone      |
+|  1 Ultima Stone      |  1 Ultima Stone      |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Meteor Stone      |  1 Flare Stone       |
+|  1 Ultima Stone      |  1 Holy Stone        |
+|  1 Ultima Stone      |  1 Meteor Stone      |
+|  1 Ultima Stone      |  1 Ultima Stone      |
++----------------------+----------------------+
+
++----------------------+
+| "Sorceress"          |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Meteor Stone      |  1 Flare Stone       |
+|  1 Ultima Stone      |  1 Holy Stone        |
+|  1 Ultima Stone      |  1 Meteor Stone      |
+|  1 Ultima Stone      |  1 Ultima Stone      |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Meteor Stone      |  1 Flare Stone       |
+|  1 Ultima Stone      |  1 Holy Stone        |
+|  1 Ultima Stone      |  1 Meteor Stone      |
+|  1 Ultima Stone      |  1 Ultima Stone      |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Meteor Stone      |  1 Flare Stone       |
+|  1 Ultima Stone      |  1 Holy Stone        |
+|  1 Ultima Stone      |  1 Meteor Stone      |
+|  1 Ultima Stone      |  1 Ultima Stone      |
++----------------------+----------------------+
+
++----------------------+
+| "Sorceress"          |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Meteor Stone      |  1 Flare Stone       |
+|  1 Ultima Stone      |  1 Holy Stone        |
+|  1 Ultima Stone      |  1 Meteor Stone      |
+|  1 Ultima Stone      |  1 Ultima Stone      |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Meteor Stone      |  1 Flare Stone       |
+|  1 Ultima Stone      |  1 Holy Stone        |
+|  1 Ultima Stone      |  1 Meteor Stone      |
+|  1 Ultima Stone      |  1 Ultima Stone      |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Meteor Stone      |  1 Flare Stone       |
+|  1 Ultima Stone      |  1 Holy Stone        |
+|  1 Ultima Stone      |  1 Meteor Stone      |
+|  1 Ultima Stone      |  1 Ultima Stone      |
++----------------------+----------------------+
+
++----------------------+
+| UFO?                 |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:   0      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  0                   |  1 Aegis Amulet      |
+|  0                   |  1 Aegis Amulet      |
+|  0                   |  1 Aegis Amulet      |
+|  0                   |  1 Aegis Amulet      |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  0                   |  1 Aegis Amulet      |
+|  0                   |  1 Aegis Amulet      |
+|  0                   |  1 Aegis Amulet      |
+|  0                   |  1 Aegis Amulet      |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  0                   |  1 Aegis Amulet      |
+|  0                   |  1 Aegis Amulet      |
+|  0                   |  1 Aegis Amulet      |
+|  0                   |  1 Aegis Amulet      |
++----------------------+----------------------+
+
++----------------------+
+| Fujin                |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Megalixir         |  1 Megalixir         |
+|  1 Megalixir         |  1 Megalixir         |
+|  1 Hero              |  1 Megalixir         |
+|  1 Hero              |  1 Megalixir         |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Megalixir         |  1 Megalixir         |
+|  1 Megalixir         |  1 Megalixir         |
+|  1 Hero              |  1 Megalixir         |
+|  1 Hero              |  1 Megalixir         |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Megalixir         |  1 Megalixir         |
+|  1 Megalixir         |  1 Megalixir         |
+|  1 Hero              |  1 Megalixir         |
+|  1 Hero              |  1 Megalixir         |
++----------------------+----------------------+
+
++----------------------+
+| Raijin               |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  2 Str Up            |  1 Str Up            |
+|  2 Str Up            |  1 Str Up            |
+|  2 Str Up            |  1 Str Up            |
+|  2 Str Up            |  1 Str Up            |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  2 Str Up            |  1 Str Up            |
+|  2 Str Up            |  1 Str Up            |
+|  2 Str Up            |  1 Str Up            |
+|  2 Str Up            |  1 Str Up            |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  2 Str Up            |  1 Str Up            |
+|  2 Str Up            |  1 Str Up            |
+|  2 Str Up            |  1 Str Up            |
+|  2 Str Up            |  1 Str Up            |
++----------------------+----------------------+
+
++----------------------+
+| Ultimecia            |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:   0      | Difficulty:   0      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+
++----------------------+
+| Griever              |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:   0      | Difficulty:   0      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+
++----------------------+
+|                      |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:   0      | Difficulty:   0      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+
++----------------------+
+| Ultimecia            |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:   0      | Difficulty:   0      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+
++----------------------+
+| Helix                |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:   0      | Difficulty:   0      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+
++----------------------+
+| Ultimecia            |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:   0      | Difficulty:   0      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+
++----------------------+
+|                      |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:   0      | Difficulty:   0      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  0 Holy War-Trial    |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 0:            | Level 0:            |
+|  0 Holy War-Trial    |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 0:            | Level 0:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+
++----------------------+
+| Seifer               |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  32      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Hero              |  1 Hero              |
+|  1 Hero              |  1 Hero              |
+|  1 Holy War          |  1 Holy War          |
+|  1 Holy War          |  1 Holy War          |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Hero              |  1 Hero              |
+|  1 Hero              |  1 Hero              |
+|  1 Holy War          |  1 Holy War          |
+|  1 Holy War          |  1 Holy War          |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Hero              |  1 Hero              |
+|  1 Hero              |  1 Hero              |
+|  1 Holy War          |  1 Holy War          |
+|  1 Holy War          |  1 Holy War          |
++----------------------+----------------------+
+
++----------------------+
+| Slapper              |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  2 Hi-Potion         |  1 Hi-Potion         |
+|  2 Hi-Potion         |  1 Hi-Potion         |
+|  2 Hi-Potion         |  2 Hi-Potion         |
+|  2 Hi-Potion         |  2 Hi-Potion         |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  2 Hi-Potion         |  1 Hi-Potion         |
+|  2 Hi-Potion         |  1 Hi-Potion         |
+|  2 Hi-Potion         |  2 Hi-Potion         |
+|  2 Hi-Potion         |  2 Hi-Potion         |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  2 Hi-Potion         |  1 Hi-Potion         |
+|  2 Hi-Potion         |  1 Hi-Potion         |
+|  2 Hi-Potion         |  2 Hi-Potion         |
+|  2 Hi-Potion         |  2 Hi-Potion         |
++----------------------+----------------------+
+
++----------------------+
+| Red Giant            |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:   0      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  0                   |  1 Diamod Armor      |
+|  0                   |  1 Diamod Armor      |
+|  0                   |  1 Diamod Armor      |
+|  0                   |  1 Diamod Armor      |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  0                   |  1 Diamod Armor      |
+|  0                   |  1 Diamod Armor      |
+|  0                   |  1 Diamod Armor      |
+|  0                   |  1 Diamod Armor      |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  0                   |  1 Diamod Armor      |
+|  0                   |  1 Diamod Armor      |
+|  0                   |  1 Diamod Armor      |
+|  0                   |  1 Diamod Armor      |
++----------------------+----------------------+
+
++----------------------+
+| Elnoyle              |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Moon Stone        |  6 Wizard Stone      |
+|  1 Moon Stone        |  6 Wizard Stone      |
+|  1 Moon Stone        |  1 Moon Stone        |
+|  2 Moon Stone        |  2 Moon Stone        |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Moon Stone        |  8 Wizard Stone      |
+|  1 Moon Stone        |  1 Moon Stone        |
+|  2 Moon Stone        |  1 Energy Crystal    |
+|  2 Moon Stone        |  2 Energy Crystal    |
++----------------------+----------------------+
+| Level 40:            | Level 40:            |
+|  2 Moon Stone        |  2 Energy Crystal    |
+|  2 Moon Stone        |  2 Energy Crystal    |
+|  4 Moon Stone        |  3 Energy Crystal    |
+|  4 Moon Stone        |  4 Energy Crystal    |
++----------------------+----------------------+
+
++----------------------+
+| Tiamat               |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:   0      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  0                   |  1 Status Guard      |
+|  0                   |  1 Status Guard      |
+|  0                   |  1 Status Guard      |
+|  0                   |  1 Status Guard      |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  0                   |  1 Status Guard      |
+|  0                   |  1 Status Guard      |
+|  0                   |  1 Status Guard      |
+|  0                   |  1 Status Guard      |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  0                   |  1 Status Guard      |
+|  0                   |  1 Status Guard      |
+|  0                   |  1 Status Guard      |
+|  0                   |  1 Status Guard      |
++----------------------+----------------------+
+
++----------------------+
+| Catoblepas           |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:   0      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  0                   |  1 Status Atk        |
+|  0                   |  1 Status Atk        |
+|  0                   |  1 Status Atk        |
+|  0                   |  1 Status Atk        |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  0                   |  1 Status Atk        |
+|  0                   |  1 Status Atk        |
+|  0                   |  1 Status Atk        |
+|  0                   |  1 Status Atk        |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  0                   |  1 Status Atk        |
+|  0                   |  1 Status Atk        |
+|  0                   |  1 Status Atk        |
+|  0                   |  1 Status Atk        |
++----------------------+----------------------+
+
++----------------------+
+| Wedge                |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Strength Love     |  8 Remedy            |
+|  1 Strength Love     |  8 Remedy            |
+|  1 Strength Love     |  8 Remedy            |
+|  1 Strength Love     |  8 Remedy            |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Strength Love     |  8 Remedy            |
+|  1 Strength Love     |  8 Remedy            |
+|  1 Strength Love     |  8 Remedy            |
+|  1 Strength Love     |  8 Remedy            |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Strength Love     |  8 Remedy            |
+|  1 Strength Love     |  8 Remedy            |
+|  1 Strength Love     |  8 Remedy            |
+|  1 Strength Love     |  8 Remedy            |
++----------------------+----------------------+
+
++----------------------+
+| Biggs                |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Regen Ring        |  3 Elixir            |
+|  1 Regen Ring        |  3 Elixir            |
+|  1 Regen Ring        |  3 Elixir            |
+|  1 Regen Ring        |  3 Elixir            |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Regen Ring        |  3 Elixir            |
+|  1 Regen Ring        |  3 Elixir            |
+|  1 Regen Ring        |  3 Elixir            |
+|  1 Regen Ring        |  3 Elixir            |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Regen Ring        |  3 Elixir            |
+|  1 Regen Ring        |  3 Elixir            |
+|  1 Regen Ring        |  3 Elixir            |
+|  1 Regen Ring        |  3 Elixir            |
++----------------------+----------------------+
+
++----------------------+
+| Fujin                |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  2 Megalixir         |  1 Megalixir         |
+|  2 Megalixir         |  1 Megalixir         |
+|  2 Megalixir         |  1 Megalixir         |
+|  2 Megalixir         |  1 Megalixir         |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  2 Megalixir         |  1 Megalixir         |
+|  2 Megalixir         |  1 Megalixir         |
+|  2 Megalixir         |  1 Megalixir         |
+|  2 Megalixir         |  1 Megalixir         |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  2 Megalixir         |  1 Megalixir         |
+|  2 Megalixir         |  1 Megalixir         |
+|  2 Megalixir         |  1 Megalixir         |
+|  2 Megalixir         |  1 Megalixir         |
++----------------------+----------------------+
+
++----------------------+
+| Raijin               |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:  64      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Power Wrist       |  3 Str Up            |
+|  1 Power Wrist       |  4 Str Up            |
+|  1 Power Wrist       |  5 Str Up            |
+|  1 Power Wrist       |  6 Str Up            |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Power Wrist       |  3 Str Up            |
+|  1 Power Wrist       |  4 Str Up            |
+|  1 Power Wrist       |  5 Str Up            |
+|  1 Power Wrist       |  6 Str Up            |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Power Wrist       |  3 Str Up            |
+|  1 Power Wrist       |  4 Str Up            |
+|  1 Power Wrist       |  5 Str Up            |
+|  1 Power Wrist       |  6 Str Up            |
++----------------------+----------------------+
+
++----------------------+
+| UFO?                 |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:   0      | Difficulty:   0      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+
++----------------------+
+| UFO?                 |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:   0      | Difficulty:   0      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+
++----------------------+
+| UFO?                 |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:   0      | Difficulty:   0      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+
++----------------------+
+| UFO?                 |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty:   0      | Difficulty:   0      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
+|  0                   |  0                   |
++----------------------+----------------------+
+
++----------------------+
+| Gunblade             |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 255      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  2 Phoenix Down      |  8 Zombie Powder     |
+|  2 Phoenix Down      |  8 Zombie Powder     |
+|  2 Phoenix Down      |  8 Zombie Powder     |
+|  2 Phoenix Down      |  8 Zombie Powder     |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  2 Phoenix Down      |  8 Zombie Powder     |
+|  2 Phoenix Down      |  8 Zombie Powder     |
+|  2 Phoenix Down      |  8 Zombie Powder     |
+|  2 Phoenix Down      |  8 Zombie Powder     |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  2 Phoenix Down      |  8 Zombie Powder     |
+|  2 Phoenix Down      |  8 Zombie Powder     |
+|  2 Phoenix Down      |  8 Zombie Powder     |
+|  2 Phoenix Down      |  8 Zombie Powder     |
++----------------------+----------------------+
+
++----------------------+
+| Base Soldier         |
++----------------------+----------------------+
+| Stolen Items         | Dropped Items        |
+| Difficulty: 128      | Difficulty: 192      |
++----------------------+----------------------+
+| Level  1:            | Level  1:            |
+|  1 Hi-Potion         |  1 Potion            |
+|  1 Hi-Potion         |  1 Potion            |
+|  8 Hi-Potion         |  8 Normal Ammo       |
+|  1 Hi-Potion         |  1 Phoenix Down      |
++----------------------+----------------------+
+| Level 20:            | Level 20:            |
+|  1 Hi-Potion         |  1 Potion            |
+|  1 Hi-Potion         |  1 Potion            |
+|  8 Hi-Potion         |  8 Normal Ammo       |
+|  1 Hi-Potion         |  1 Phoenix Down      |
++----------------------+----------------------+
+| Level 30:            | Level 30:            |
+|  1 Hi-Potion         |  1 Potion            |
+|  1 Hi-Potion         |  1 Potion            |
+|  8 Hi-Potion         |  8 Normal Ammo       |
+|  1 Hi-Potion         |  1 Phoenix Down      |
++----------------------+----------------------+
+

@@ -1,0 +1,182 @@
+00-26 | 00 00 00 00 00 00 00 00 00 00 01 01 
+27-9E | 00 00 00 00 00 01 01 02 02 02 03 04
+9F-D0 | 09 09 09 0A 0A 0B 0B 0C 0C 0D 0D 0E
+D1-F8 | 00 00 01 01 01 02 03 04 05 06 07 08
+F9-FF | 00 01 02 0F 03 04 05 06 07 08 08 0F
+
+
+   Set 00
+   ======
+ 2 Fire
+ 2 Blizzard
+ 2 Thunder
+ 2 Cure
+ 3 Fire
+ 3 Blizzard
+ 3 Thunder
+ 1 Full-cure
+
+   Set 01
+   ======
+ 2 Fira
+ 2 Blizzara
+ 2 Thundara
+ 1 Cura
+ 3 Cura
+ 3 Blizzara
+ 3 Thundara
+ 1 Full-cure
+
+   Set 02
+   ======
+ 2 Firaga
+ 2 Blizzaga
+ 2 Thundaga
+ 1 Curaga
+ 3 Firaga
+ 3 Blizzaga
+ 3 Thundaga
+ 1 Wall
+
+   Set 03
+   ======
+ 3 Water
+ 3 Aero
+ 2 Bio
+ 1 Full-cure
+ 3 Firaga
+ 3 Blizzaga
+ 3 Thundaga
+ 1 Rapture
+
+   Set 04
+   ======
+ 3 Water
+ 3 Aero
+ 3 Bio
+ 3 Demi
+ 2 Holy
+ 2 Flare
+ 1 Quake
+ 1 Rapture
+
+   Set 05
+   ======
+ 3 Bio
+ 3 Demi
+ 2 Holy
+ 2 Flare
+ 2 Meteor
+ 1 Quake
+ 1 Tornado
+ 1 Rapture
+
+   Set 06
+   ======
+ 3 Demi
+ 3 Holy
+ 2 Flare
+ 1 Meteor
+ 1 Quake
+ 1 Tornado
+ 1 Ultima
+ 1 Rapture
+
+   Set 07
+   ======
+ 3 Holy
+ 3 Flare
+ 1 Meteor
+ 2 Quake
+ 1 Tornado
+ 2 Ultima
+ 1 Rapture
+ 2 Tornado
+
+   Set 08
+   ======
+ 2 Meteor
+ 3 Holy
+ 1 Ultima
+ 2 Ultima
+ 1 Ultima
+ 2 Ultima
+ 2 Ultima
+ 2 Ultima
+
+   Set 09
+   ======
+ 3 Blind
+ 3 Sleep
+ 3 Silence
+ 3 Esuna
+ 3 Blind
+ 3 Sleep
+ 3 Silence
+ 1 Full-cure
+ 
+   Set 0A
+   ======
+ 3 Protect
+ 3 Aura
+ 3 Haste
+ 3 Drain
+ 3 Blind
+ 3 Sleep
+ 3 Silence
+ 1 Full-cure
+
+   Set 0B
+   ======
+ 3 Break
+ 3 Float
+ 3 Regen
+ 3 Protect
+ 3 Aura
+ 3 Haste
+ 2 Drain
+ 1 Wall
+
+   Set 0C
+   ======
+ 3 Dispel
+ 3 Shell
+ 3 Double
+ 3 Slow
+ 3 Break
+ 3 Confuse
+ 3 Curaga
+ 1 Wall
+
+   Set 0D
+   ======
+ 3 Death
+ 3 Pain
+ 3 Stop
+ 3 Dispel
+ 3 Shell
+ 3 Double
+ 3 Slow
+ 1 Rapture
+
+   Set 0E
+   ======
+ 3 Berserk
+ 3 Death
+ 3 Pain
+ 3 Zombie
+ 3 Meltdown
+ 3 Curaga
+ 3 Reflect
+ 3 Triple
+
+   Set 0F
+   ======
+ 3 Holy
+ 2 Meteor
+ 1 Ultima
+ 2 Ultima
+ 3 Meteor
+ 2 Ultima
+ 3 Ultima
+ 1 The End

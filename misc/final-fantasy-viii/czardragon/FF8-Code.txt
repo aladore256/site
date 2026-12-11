@@ -1,0 +1,537 @@
+80079020 ???? = Magic 00
+8007905C ???? = Magic 01
+80079D40 ???? = Magic 38
+80079D7C ???? = Summon 00
+80079E00 ???? = Summon 01
+8007A538 ???? = Summon 0F
+8007A5BA ???? = Enemy 0000
+8007A5CE ???? = Enemy 0001
+8007C3A6 ???? = Enemy 017F
+8007C74C ???? = Item 00
+8007C764 ???? = Item 01
+8007CA34 ???? = Item 1F
+
+
+0000 | E |                    |
+0000 | E | A382               |
+0000 | E | A383               |
+0000 | E | Arm Crush          |
+0000 | E | Arm Hug            |
+0000 | E | Arm Slash          |
+0000 | E | Assault Horn       |
+0000 | E | Astral Punch       |
+0000 | E | Barrier Change     |
+0000 | E | Bear Hug           |
+0000 | E | Bite               |
+0000 | E | BiteBite           |
+0000 | E | Blade Slice        |
+0000 | E | Charge             |
+0000 | E | Chef's Knife       |
+0000 | E | Counter Slice      |
+0000 | E | Counter Twist      |
+0000 | E | Deadly Horn        |
+0000 | E | Death Claw         |
+0000 | E | Double Sword       |
+0000 | E | Gigantic Sword     |
+0000 | E | Grab Punch         |
+0000 | E | Grand Sword        |
+0000 | E | Hind Kick          |
+0000 | E | Iai Blow           |
+0000 | E | It's sharp!        |
+0000 | E | Mower              |
+0000 | E | Needle             |
+0000 | E | Onrush             |
+0000 | E | Power Bomb         |
+0000 | E | Raijin Special     |
+0000 | E | Sai                |
+0000 | E | Shoulder Charge    |
+0000 | E | Soul Crush         |
+0000 | E | Squeeze            |
+0000 | E | Sticky Icky        |
+0000 | E | Store              |
+0000 | E | Super Arm          |
+0000 | E | Tail Blade         |
+0000 | E | Tail Needle        |
+0000 | E | Telekinesis        |
+0000 | E | Thrust             |
+0000 | E | Upward Kick        |
+0000 | E | Vacuum Wave        |
+0000 | E | Vampire            |
+0000 | M |                    |
+0001 | E |                    |
+0001 | I | Phoenix Pinion     | When used in battle...
+0001 | M | Cure               | Restore HP
+0002 | I | Gysahl Greens      | Chocobo related...?
+0002 | M | Catastrophe        | Major damage to all enemies
+0002 | M | Fire               | Fire magic damage/one enemy
+0002 | M | Percent            | Put enemies near death
+0003 | E | Thunder            |
+0003 | M | Thunder            | Thunder magic damage/one enemy
+0004 | M | Double             | Use magic successively
+0005 | I | Phoenix Down       | Removes KO status
+0006 | G | Tsunami            | Summons Water attack GF
+0007 | I | Mega Phoenix       | Removes KO status from all members
+0008 | E | Doom               |
+000A | E | Ray-Bomb           |
+000B | E | Storm Breath       |
+000C | E | Blade Shot         |
+000D | E | Dark Mist          |
+000D | E | Poison Mist        |
+000E | I | Death Stone        | Same effect as Death
+000E | M | Death              | Cause Death
+000F | E | Draw               |
+000F | I | Friendship         | When used in battle...
+0013 | E |                    |
+0014 | E |                    |
+0015 | M | Triple             | Able to use magic 3 times
+0016 | M | Bio                | Poison damage + status change/one enemy
+0017 | E | Psycho Blast       |
+0018 | E | Esuna              |
+0018 | M | Esuna              | Remove abnormal status
+0019 | M | Cura               | Restore HP
+001A | E | Clash              |
+001B | M | Full-life          | Restore HP fully, revive from KO
+001C | M | Curaga             | Restore HP
+001D | E | Wind Blast         |
+001E | E | Counter Laser-Eye  |
+001F | E | Heartbreak         |
+0020 | I | Protect Stone      | Same effect as Protect
+0020 | M | Protect            | Reduce physical damage temporarily
+0021 | I | Shell Stone        | Same effect as Shell
+0021 | M | Shell              | Reduce magic damage temporarily
+0022 | M | Pain               | Cause Poison, Darkness, and Silence
+0023 | M | Life               | Revive from KO
+0024 | M | Confuse            | Cause Confuse
+0025 | E | Drink Magic        |
+0026 | E | Quake              |
+0026 | M | Quake              | Earth magic damage/all enemies
+0027 | E |                    |
+0027 | E | Drain              |
+0027 | E | Draw Apocalypse    |
+0027 | M | Drain              | Absorb HP
+0028 | M | Scan               | Scan enemy's HP and weakness
+0029 | E | Dribble            |
+002A | E | Shoot              |
+002B | E | Melting Bubble     |
+002C | E | Junk               |
+002D | E | Stare              |
+002E | E | Sigh               |
+002F | E | Curse              |
+0030 | E | Magma Breath       |
+0031 | E | Resonance          |
+0032 | I | Potion             | Restores HP by 200
+0032 | I | Potion+            | Restores HP by 400
+0033 | I | Hi-Potion          | Restores HP by 1000
+0033 | I | Hi-Potion+         | Restores HP by 2000
+0034 | I | X-Potion           | Fully Restores HP
+0035 | I | Mega-Potion        | Restores HP by 1000 to all members
+0036 | E | Everyone's Grudge  |
+0037 | E | Aqua Breath        |
+003A | I | Elixir             | Fully restores abnormal status and HP
+003B | I | Megalixir          | Fully restores abnormal status and HP to all
+003C | E |                    |
+003F | E |                    |
+0040 | E |                    |
+0041 | E | Great Attractor    |
+0042 | E |                    |
+0043 | I | Remedy             | Cures abnormal status
+0043 | I | Remedy+            | Cures abnormal status and Magic effects
+0044 | E | Scan               |
+0045 | E |                    |
+0046 | E | Shockwave Pulsar   |
+004B | E | Hell's Judgement   |
+004C | E |                    |
+004D | E |                    |
+004E | E | Mighty Guard       |
+004F | E |                    |
+0050 | E |                    |
+0051 | E |                    |
+0052 | E |                    |
+0053 | E |                    |
+0055 | M | The End            | Defeats all enemies
+005A | G | Chef's Knife       | Summons non-elemental attack GF
+005F | G | Silent Voice       | Summons Silence+damage attack GF
+0065 | E |                    |
+0066 | E | Thundara           |
+0066 | M | Thundara           | Thunder magic damage/one enemy
+0067 | M | Blizzara           | Ice magic damage/one enemy
+0068 | M | Blizzaga           | Ice magic damage/one enemy
+0069 | E | Thundaga           |
+0069 | M | Thundaga           | Thunder magic damage/one enemy
+006A | M | Reflect            | Reflect magic temporarily
+006B | M | Demi               | Magic to reduce one enemy's HP by 1/4
+006C | M | Berserk            | Cause Berserk
+006D | M | Dispel             | Remove magic effect
+006F | I | Aura Stone         | Same effect as Aura
+006F | M | Aura               | Able to use Limit Breaks more often
+0071 | E | Bad Breath         |
+0072 | M | Zombie             | Cause Zombie
+0073 | M | Float              | Floats
+0074 | G | Thunder Storm      | Summons Thunder attack GF
+0075 | M | Break              | Cause Petrify
+0076 | M | Aero               | Wind magic damage/one enemy
+0077 | M | Stop               | Stops temporarily
+0078 | E | Petrify Stare      |
+0079 | M | Blind              | Cause Darkness
+007A | M | Silence            | Cause Silence
+007B | M | Slow               | Reduces speed temporarily
+007C | I | Flare Stone        | Same effect as Flare
+007C | M | Flare              | Non-elemental magic damage/one enemy
+007D | M | Haste              | Increases speed temporarily
+007E | E | Electric Discharge |
+007F | E | Petrify Stare      |
+0080 | E | Gastric Juice      |
+0081 | E | Breath             |
+0082 | E | Eerie Sound Wave   |
+0083 | E | Bad Breath         |
+0084 | E | Disolving Acid     |
+0085 | E | Hypnotize          |
+0086 | E | Beam Laser         |
+0087 | E | Reflect Beam       |
+0088 | E | Oil Shot           |
+0089 | E | Oil Blast          |
+008A | E | Saliva             |
+008B | E | Sonic Wave         |
+008E | M | Fira               | Fire magic damage/one enemy
+008F | M | Firaga             | Fire magic damage/one enemy
+0090 | M | Blizzard           | Ice magic damage/one enemy
+0091 | M | Sleep              | Cause Sleep
+0092 | E | Tornado            |
+0092 | M | Tornado            | Wind magic damage/all enemies
+0093 | M | Regen              | Restore HP at regular interval
+0094 | M | Meltdown           | Non-elemental damage + make enemy Vit 0
+0095 | E | Ultima             |
+0095 | I | Ultima Stone       | Same effect as Ultima
+0095 | M | Ultima             | Non-elemental magic damage/all enemies
+0096 | E | Gatling Gun        |
+0097 | E | Cannon Blow        |
+0098 | E | Ultrasonic Waves   |
+0099 | E | Sticky Web         |
+009A | E | Ultra Waves        |
+009B | E | Sand Storm         |
+009C | E | Wild Cannon Blow   |
+009D | E | Breath             |
+009E | E | Melt-Eye           |
+00A6 | E | Megido Flame       |
+00A7 | E | Zantetsuken        |
+00A8 | E | Sleeping Gas       |
+00A9 | E | Gastric Juice      |
+00AA | E | Acid               |
+00AB | E | Poison Gas         |
+00AC | E | Morph              |
+00AD | E | Ice Breath         |
+00AE | E | Degenerator        |
+00AF | E | Holy               |
+00AF | I | Holy Stone         | Same effect as Holy
+00AF | M | Holy               | Holy magic damage/one enemy
+00B9 | G | Diamond Dust       | Summons Ice attack GF
+00B0 | E | Sand Storm         |
+00B1 | E | 1,000 Needles      |
+00B2 | E | 10,000 Needles     |
+00B3 | E |                    |
+00B4 | E | Suicide            |
+00BA | E | Blaster            |
+00BD | M | Wall               | Shell and Protect on all party members
+00BE | E | Chain Gun          |
+00BF | G | Runaway Train      | Summons Poison attack GF
+00C7 | G | 1,000 Needles      | Summons non-elemental attack GF
+00C9 | G | Hell Fire          | Summons Fire attack GF
+00CA | G | Mega Flare         | Summons non-elemental attack GF
+00CB | G | Counter Rockets    | Summons Double/Triple magic GF
+00CC | G | Holy Judgment      | Summons Holy attack GF
+00CD | G | Brotherly Love     | Summons Earth attack GF
+00CE | G | Eternal Breath     | Summons non-elemental attack GF
+00CF | E | Maelstrom          |
+00D0 | E |                    |
+00D1 | E |                    |
+00D2 | E | Bloodfest          |
+00D3 | E |                    |
+00D5 | E | Storm Breath       |
+00D6 | E | Gravija            |
+00D9 | E | Energy Bomber      |
+00DA | E |                    |
+00DB | E | Terra Break        |
+00DC | E | Light Pillar       |
+00DD | E | Apocalypse         |
+00DD | M | Apocalypse         | Non-elemental magic damage/all enemies
+00DE | M | Water              | Water magic damage/one enemy
+00DF | I | Meteor Stone       | Same effect as Meteor
+00DF | M | Meteor             | Non-elemental magic damage/all enemies
+00E2 | E | White Wind         |
+00E3 | E |                    |
+00E7 | E | Disease Breath     |
+00E8 | E | Breath of Death    |
+00E9 | E | Earthquake         |
+00EA | E | Fart               |
+00EB | E | Breath             |
+00EC | E | Gas                |
+00ED | E | Explosion          |
+00EE | E | Breath             |
+00EF | E | Ochu Dance         |
+00F0 | E | Earthquake         |
+00F1 | E |                    |
+00F2 | E | Beam Cannon        |
+00F3 | E |                    |
+00F4 | E |                    |
+00F5 | E |                    |
+00F6 | E |                    |
+00F7 | E |                    |
+00F9 | E |                    |
+00FA | E | Beam Cannon        |
+00FB | E | Demon Slice        |
+00FC | E | Corona             |
+00FD | E | Twin Homing Laser  |
+00FE | E | Homing Laser       |
+00FF | E | Homing Laser       |
+0100 | E | Sand Shake         |
+0101 | E | Mega Flare         |
+0102 | E | Mad Cow Special    |
+0108 | E |                    |
+0109 | E |                    |
+010A | E |                    |
+010B | E |                    |
+010C | E |                    |
+010D | E |                    |
+010E | E |                    |
+0114 | E |                    |
+0115 | E |                    |
+0116 | G | Ruby Light         | Summons Reflect magic GF
+0117 | E | Mega Spark         |
+0118 | M | Full-cure          | Restores HP and abnormal status to all
+0119 | E | Shotgun            |
+011A | E | Evil-Eye           |
+011B | E | Magic Summon       |
+011C | E | Micro Missiles     |
+011D | E | Thunder Summon     |
+011E | E | Mini Pulse Cannon  |
+011F | E | Mega Pulse Cannon  |
+0120 | M | Rapture            | Removes enemy
+0121 | E | "Brrawghh!"        |
+0122 | E |                    |
+0123 | G | Tornado Zone       | Summons Wind attack GF
+0124 | I | Soft               | Cures Petrify
+0125 | I | Eye Drops          | Cures Darkness
+0126 | I | Antidote           | Cures Poison
+0127 | I | Echo Screen        | Cures Silence
+0128 | I | Holy Water         | Cures Zombie, Curse
+012A | E |                    |
+012D | E |                    |
+012E | E | Snipe Laser        |
+012F | E |                    |
+0130 | E | Boomerang Sword    |
+0134 | E |                    |
+0135 | I | Hero               | Makes character invincible
+0135 | I | Hero-trial         | Makes character invincible sometimes
+0136 | I | Holy War           | Makes all party members invincible
+0136 | I | Holy War-trial     | Makes all party members invincible sometimes
+0137 | E | Gravija            |
+0138 | E | Megido Flame       |
+0139 | E | Ray-Bomb           |
+013A | E |                    |
+013B | E |                    |
+013C | E |                    |
+013E | E |                    |
+013F | E |                    |
+0140 | E | Dark Flare         |
+0141 | E | Ker Plunk          |
+0142 | E | Zan                |
+0143 | E | Metsu              |
+0144 | E |                    |
+0145 | G | Dark Messenger     | Summons non-elemental attack GF
+0146 | E | Zantetsuken        |
+014B | E |                    |
+0158 | E |                    |
+0159 | E | LV5 Death          |
+
+
+
+800793E0
+========
+0104 = Shockwave Pulsar
+0105 = Laguna Limit?
+0106 = Kiros Limit?
+0107 = Ward Limit?
+0108 = Battle Ending
+0109 = Battle Ending
+010A = Battle Ending
+010B = Battle Ending
+010C = Battle Ending
+010D = Battle Ending
+010E = Battle Ending
+010F = ?Restore?
+0110 = ?Status?
+0111 = ?Reflect?
+0130 = *CRASH*
+0140 = ???
+
+Spell #00
+=========
+3007901C 00?? = First Byte (Spell #0000)
+3007D93C 00?? = First Byte (Spell #0138)
+
+30079033 00?? = HP (*100)
+
+
+Meteor
+======
+800793DC ???? = Spell  Text Pointer
+800793DE ???? = Effect Text Pointer
+800793E0 ???? = Effect
+300793F3 00?? = HP (*100)
+300793F4 00?? = Str
+300793F5 00?? = Vit
+300793F6 00?? = Mag
+300793F7 00?? = Spr
+300793F8 00?? = Spd
+300793F9 00?? = Eva (/2.5)
+300793FA 00?? = Hit
+300793FB 00?? = Luck
+800793FC yyxx = Elemental Attack
+800793FC yyxx = Elemental Attack
+800793FE yyxx = Elemental Defense
+800793FE yyxx = Elemental Defense
+30079400 00?? = Status Attack
+30079401 00?? = Status Defense
+80079402 ???? = Status Attack
+80079404 ???? = Status Defense
+
+
+01 = Fire
+02 = Ice
+04 = Thunder
+08 = Earth
+10 = Poison
+20 = Wind
+40 = Water
+80 = Holy
+
+0001 = Death
+0002 = Poison
+0004 = Petrify
+0008 = Darkness
+0010 = Silence
+0020 = Berserk
+0040 = Zombie
+0080 = Sleep
+0100 = Slow
+0200 = Stop
+0400 = Curse
+0800 = Confuse
+1000 = Drain
+
+
+800781FC ???? - Master Card Rule Modifier
+
+80077818 ???? - Spell (LSB), Quantity (MSB)
+80078973 ?? - More Detailed?
+
+????
+====
+8007890E: 0C A0 54 00
+80078912: 06 83 50 00
+80078916: 02 80 D4 00
+8007891A: 04 82 D4 00
+8007891E: 05 A0 50 00
+
+
+1st Column = Spell
+2nd Column = Quantity
+
+Magic
+=====
+80078972: 17 64 00 14 00 | 18 64 00 15 05 | 19 64 00 15 05
+80078981: 1A 64 00 14 00 | 1B 64 40 14 04 | 03 64 80 54 04
+80078990: 06 64 80 54 00 | 09 64 80 54 00 | 0A 64 80 54 00
+8007899F: 0C 64 80 54 04 | 0D 64 80 54 00 | 11 64 80 44 04
+800789AE: 12 64 80 44 00 | 0E 64 80 54 04 | 0F 64 80 54 04
+800789BD: 10 64 80 46 04 | 13 64 80 44 04 | 28 64 C0 64 04
+800789CC: 2E 64 80 54 04 | 2A 64 80 54 00 | 2B 64 80 54 00
+800789DB: 22 64 40 14 04 | 1C 64 40 54 00 | 1D 64 40 14 00
+800789EA: 1E 64 40 14 00 | 1F 64 40 14 04 | 2C 64 80 54 00
+800789F9: 23 64 40 14 00 | 25 64 C0 54 00 | 31 64 80 54 04
+80078A08: 2D 64 80 54 04 | 20 64 40 14 04 |
+
+????
+====
+80078A12: 40 01 80 48 00 | 45 01 80 48 00 | 49 01 80 08 00
+80078A21: 4B 01 80 48 00 | 4E 01 80 42 00
+
+00: Curaga, Life, Full-life, Regen
+40: Esuna, Triple, Dispel, Protect, Shell, Reflect, Haste, Aura
+80: Firaga, Blizzaga, Thundaga, Water, Bio, Demi, Quake, Tornado, Holy, Flare, Meteor,
+    Berserk, Break, Death, Drain, Meltdown, Pain
+C0: Sleep, Stop
+
+14: Curaga, Regen	Esuna, Triple, Protect, Shell, Reflect, Haste, Aura
+15: Life, Full-life
+44:					Quake, Tornado, Ultima
+46: 					Meteor
+54: 					Firaga, Blizzaga, Thundaga, Water, Bio, Demi, Holy,
+					Flare, Berserk, Break, Death, Dispel, Drain, Stop,
+					Meltdown, Pain
+64:			Sleep
+
+00: Curaga, Regen	Protect, Shell, Haste	Blizzaga, Thundaga, Water, Demi, Tornado, Break,
+						Dispel, Drain, Stop
+04: 			Esuna, Sleep, Triple,	Firaga, Bio, Quake, Holy, Flare, Meteor, Ultima
+			Reflect, Aura		Berserk, Death, Meltdown, Pain
+05: Life, Full-life
+
+00=Not Junctioned
+
+01 | Fire                    Fire magic damage/one enemy
+02 | Fira                    Fire magic damage/one enemy
+03 | Firaga                  Fire magic damage/one enemy
+04 | Blizzard                Ice magic damage/one enemy
+05 | Blizzara                Ice magic damage/one enemy
+06 | Blizzaga                Ice magic damage/one enemy
+07 | Thunder                 Thunder magic damage/one enemy
+08 | Thundara                Thunder magic damage/one enemy
+09 | Thundaga                Thunder magic damage/one enemy
+0A | Water                   Water magic damage/one enemy
+0B | Aero                    Wind magic damage/one enemy
+0C | Bio                     Poison damage + status change/one enemy
+0D | Demi                    Magic to reduce one enemy's HP by 1/4
+0E | Holy                    Holy magic damage/one enemy
+0F | Flare                   Non-elemental magic damage/one enemy
+10 | Meteor                  Non-elemental magic damage/all enemies
+11 | Quake                   Earth magic damage/all enemies
+12 | Tornado                 Wind magic damage/all enemies
+13 | Ultima                  Non-elemental magic damage/all enemies
+14 | Apocalypse              Non-elemental magic damage/all enemies
+15 | Cure                    Restore HP
+16 | Cura                    Restore HP
+17 | Curaga                  Restore HP
+18 | Life                    Revive from KO
+19 | Full-life               Restore HP fully, revive from KO
+1A | Regen                   Restore HP at regular interval
+1B | Esuna                   Remove abnormal status
+1C | Dispel                  Remove magic effect
+1D | Protect                 Reduce physical damage temporarily
+1E | Shell                   Reduce magic damage temporarily
+1F | Reflect                 Reflect magic temporarily
+20 | Aura                    Able to use Limit Breaks more often
+21 | Double                  Use magic successively
+22 | Triple                  Able to use magic 3 times
+23 | Haste                   Increases speed temporarily
+24 | Slow                    Reduces speed temporarily
+25 | Stop                    Stops temporarily
+26 | Blind                   Cause Darkness
+27 | Confuse                 Cause Confuse
+28 | Sleep                   Cause Sleep
+29 | Silence                 Cause Silence
+2A | Break                   Cause Petrify
+2B | Death                   Cause Death
+2C | Drain                   Absorb HP
+2D | Pain                    Cause Poison, Darkness, and Silence
+2E | Berserk                 Cause Berserk
+2F | Float                   Floats
+30 | Zombie                  Cause Zombie
+31 | Meltdown                Non-elemental damage + make enemy Vit 0
+32 | Scan                    Scan enemy's HP and weakness
+33 | Full-cure               Restores HP and abnormal status to all
+34 | Wall                    Shell and Protect on all party members
+35 | Rapture                 Removes enemy
+36 | Percent                 Put enemies near death
+37 | Catastrophe             Major damage to all enemies
+38 | The End                 Defeats all enemies

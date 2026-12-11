@@ -1,0 +1,13 @@
+"Saut de corde automatique (CD1)
+D2078343 03E8
+E007C0A8 0001
+30078342 0001
+"Saut de corde automatique (CD4)
+D2078353 03E8
+E007C0A8 0001
+30078352 0001
+"Ultime Grenouille Or
+3007B6C9 0001
+3007B6CA 00FF
+3007B6B8 0008
+.L'ultime grenouille or sera au Marais de Lachenta.
